@@ -53,6 +53,11 @@ trait TraitTimelineData
     protected $edtfHumanizerResolved = false;
 
     /**
+     * @var array|false|null Languages to filter values, false when not filtered.
+     */
+    protected $valueLangs;
+
+    /**
      * ISO 8601 datetime pattern
      *
      * The standard permits the expansion of the year representation beyond
@@ -111,8 +116,50 @@ trait TraitTimelineData
             $value = $resource->owner();
             return $value ? $value->name() : null;
         } else {
-            return $resource->value($field, ['default' => null]);
+            return $this->valueLang($resource, $field, ['default' => null]);
         }
+    }
+
+    /**
+     * Get the languages of the site to filter values, like the site pages.
+     *
+     * The values without language are kept. The values are not filtered when
+     * the site setting "filter_locale_values" is not set.
+     */
+    protected function valueLangs(): ?array
+    {
+        if ($this->valueLangs === null) {
+            $this->valueLangs = false;
+            try {
+                $filter = (bool) $this->siteSettings->get('filter_locale_values');
+                $locale = $filter ? (string) $this->siteSettings->get('locale') : '';
+            } catch (\Throwable $e) {
+                $filter = false;
+                $locale = '';
+            }
+            if ($filter) {
+                $locale = strtr($locale ?: (string) $this->settings->get('locale'), ['_' => '-']);
+                if ($locale) {
+                    $this->valueLangs = array_values(array_unique([$locale, strtok($locale, '-'), '']));
+                }
+            }
+        }
+        return $this->valueLangs ?: null;
+    }
+
+    /**
+     * Get the value(s) in the language of the site, else any value.
+     */
+    protected function valueLang(AbstractResourceEntityRepresentation $resource, string $term, array $options = [])
+    {
+        $langs = $this->valueLangs();
+        if ($langs) {
+            $result = $resource->value($term, ['lang' => $langs] + $options);
+            if ($result) {
+                return $result;
+            }
+        }
+        return $resource->value($term, $options);
     }
 
     /**
@@ -143,7 +190,7 @@ trait TraitTimelineData
                     $result['o:owner'][] = ['value' => $value->name()];
                 }
             } else {
-                foreach ($resource->value($field, ['all' => true]) as $value) {
+                foreach ($this->valueLang($resource, $field, ['all' => true]) as $value) {
                     $result[$field][] = ['value' => (string) $value];
                 }
             }

@@ -114,11 +114,11 @@ abstract class AbstractTimelineData extends AbstractPlugin
                 ? $this->valuesFromAnnotations($item, $propertyItemDate, $propertyItemDateVa)
                 : $item->value($propertyItemDate, ['all' => true]);
             $itemTitle = strip_tags($propertyItemTitle
-                ? (string) $item->value($propertyItemTitle)
-                : $item->displayTitle());
+                ? (string) $this->valueLang($item, $propertyItemTitle)
+                : $item->displayTitle(null, $this->valueLangs()));
             $itemDescription = $this->snippet($propertyItemDescription
-                ? (string) $item->value($propertyItemDescription)
-                : $item->displayDescription(), 200);
+                ? (string) $this->valueLang($item, $propertyItemDescription)
+                : $item->displayDescription(null, $this->valueLangs()), 200);
             $itemGroup = $fieldGroupVa
                 ? $this->firstValueFromAnnotations($item, $fieldGroup, $fieldGroupVa)
                 : $this->resourceMetadataSingle($item, $fieldGroup);

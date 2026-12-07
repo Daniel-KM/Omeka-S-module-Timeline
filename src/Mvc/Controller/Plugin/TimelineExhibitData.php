@@ -366,9 +366,7 @@ class TimelineExhibitData extends AbstractPlugin
         if ($slideData['headline']) {
             $text['headline'] = $slideData['headline'];
         } elseif ($slideData['resource']) {
-            $text['headline'] = $slideData['resource'] instanceof MediaRepresentation
-                ? (string) $slideData['resource']->displayTitle()
-                : (string) $slideData['resource']->displayTitle();
+            $text['headline'] = (string) $slideData['resource']->displayTitle(null, $this->valueLangs());
         }
 
         if ($text['headline'] && $slideData['resource']) {
@@ -391,7 +389,7 @@ class TimelineExhibitData extends AbstractPlugin
         if ($slideData['html']) {
             $text['text'] = $slideData['html'];
         } elseif ($slideData['resource']) {
-            $text['text'] = (string) $slideData['resource']->displayDescription();
+            $text['text'] = (string) $slideData['resource']->displayDescription(null, $this->valueLangs());
         }
 
         return array_filter(array_map('strval', $text), 'strlen') ?: null;
@@ -488,8 +486,8 @@ class TimelineExhibitData extends AbstractPlugin
 
         // Don't duplicate the title and the caption for item.
         if ($isMedia) {
-            $media['title'] = $mainResource->displayTitle('') ?: null;
-            $media['caption'] = $slideData['caption'] ?: $mainResource->displayDescription('');
+            $media['title'] = $mainResource->displayTitle('', $this->valueLangs()) ?: null;
+            $media['caption'] = $slideData['caption'] ?: $mainResource->displayDescription('', $this->valueLangs());
         } elseif ($slideData['caption']) {
             $media['caption'] = $slideData['caption'];
         }
@@ -497,7 +495,7 @@ class TimelineExhibitData extends AbstractPlugin
         if ($slideData['credit']) {
             $media['credit'] = $slideData['credit'];
         } elseif ($this->creditProperty) {
-            $value = $resource->value($this->creditProperty) ?: $mainResource->value($this->creditProperty);
+            $value = $this->valueLang($resource, $this->creditProperty) ?: $this->valueLang($mainResource, $this->creditProperty);
             if ($value) {
                 $media['credit'] = $value->asHtml();
             }

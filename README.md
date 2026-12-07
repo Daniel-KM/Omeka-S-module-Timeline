@@ -19,7 +19,8 @@ See general end user documentation for [installing a module].
 The module requires the module [Common], that should be installed first.
 
 The module uses an external library to allow to load timeline from a standard
-spreadsheet, so use the release zip to install it, or use and init the source.
+spreadsheet and the javascript library [Simile Timeline], so use the release zip
+to install it, or use and init the source.
 
 * From the zip
 
@@ -34,6 +35,9 @@ the module to `Timeline`, and go to the root module, and run:
 ```sh
 composer install --no-dev
 ```
+
+The library Simile Timeline is downloaded by [external assets] from the release
+of the module, because it is a slightly fixed version of the original one.
 
 Then install it like any other Omeka module and follow the config instructions.
 
@@ -435,3 +439,5 @@ and the [Curiothèque] of the [Institut Curie].
 [Institut Curie]: https://curie.fr/
 [GitLab]: https://gitlab.com/Daniel-KM
 [Daniel-KM]: https://gitlab.com/Daniel-KM "Daniel Berthereau"
+[external assets]: https://gitlab.com/sempia/composer-plugin-external-assets
+[Simile Timeline]: https://www.simile-widgets.org/timeline

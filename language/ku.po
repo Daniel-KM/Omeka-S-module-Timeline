@@ -1,173 +1,803 @@
 # Translation for the Neatline Time plugin for Omeka.
-# 
+#
 # Translators:
 msgid ""
 msgstr ""
 "Project-Id-Version: Neatline\n"
-"Report-Msgid-Bugs-To: http://github.com/scholarslab/NeatlineTime/issues\n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: 2012-06-18 15:59+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Kurdish (http://www.transifex.com/projects/p/neatline/language/ku/)\n"
+"Language-Team: Kurdish (http://www.transifex.com/projects/p/neatline/"
+"language/ku/)\n"
+"Language: ku\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ku\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: NeatlineTimePlugin.php:205
+#: data/scripts/upgrade.php:42 Module.php:62
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Divê modula %1$s bo guhertoya %2$s an nûtir bê nûkirin."
+
+#: data/scripts/upgrade.php:46 data/scripts/upgrade.php:61
+#: data/scripts/upgrade.php:318
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Pêdiviyek kêm e. Nûkirin nabe."
+
+#: data/scripts/upgrade.php:53 Module.php:54
+#, php-format
+msgid "The module %1$s requires PHP %2$s or later."
+msgstr "Modula %1$s PHP %2$s an nûtir hewce dike."
+
+#: src/Controller/ApiController.php:269
+msgid "Method Not Allowed"
+msgstr "Rêbaz ne destûrdayî ye"
+
+#: src/Mvc/Controller/Plugin/AbstractTimelineData.php:262
+#: src/Mvc/Controller/Plugin/TimelineExhibitData.php:263
+msgid "Events"
+msgstr "Bûyer"
+
+#: view/common/block-layout/admin/timeline-form.phtml:19
 msgid ""
-"<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
-"          will remove all custom Timeline records."
+"Items can be selected in the whole base or in a limited list via the query "
+"below."
 msgstr ""
+"Babet dikarin ji tevahiya bingehê an ji lîsteyeke sînordar bi rêya lêpirsîna "
+"li jêr bên hilbijartin."
 
-#: NeatlineTimePlugin.php:273 NeatlineTimePlugin.php:294
-#: NeatlineTimePlugin.php:340
-msgid "Neatline Time"
-msgstr ""
+#: view/common/block-layout/admin/timeline-form.phtml:20
+msgid "The default item pool is the current site one."
+msgstr "Hewza babetan a standard ya malpera heyî ye."
 
-#: NeatlineTimePlugin.php:341
-msgid "Embed a NeatlineTime timeline."
-msgstr ""
+#: view/common/block-layout/admin/timeline-form.phtml:21
+msgid "Items without a date are automatically filtered."
+msgstr "Babetên bê dîrok bixweber têne parzûnkirin."
 
-#: config_form.php:2
-msgid "Item Date"
-msgstr ""
+#: view/common/block-layout/admin/timeline-form.phtml:23
+#, php-format
+msgid "There are currently %s items in this timeline’s pool."
+msgstr "Niha di hewza vê xeta demê de %s babet hene."
 
-#: config_form.php:8
+#: view/common/block-layout/admin/timeline-form.phtml:27
 msgid ""
-"The date field to use to retrieve and display items on a timeline. Default "
-"is DC:Date."
+"There are more than 100 items, so the timeline won’t be usable and may "
+"display slowly or causes an overload. It is recommended to limit pool with "
+"the query below."
 msgstr ""
+"Ji 100 babetan zêdetir hene, ji ber vê yekê xeta demê nayê bikaranîn û dibe "
+"ku hêdî xuya bibe an barê zêde çêbike. Tê pêşniyarkirin ku hewz bi lêpirsîna "
+"li jêr bê sînordarkirin."
 
-#: config_form.php:14
-msgid "Item Title"
-msgstr ""
-
-#: config_form.php:21
+#: view/common/block-layout/admin/timeline-form.phtml:31
 msgid ""
-"The title field to use when displaying an item on a timeline. Default is "
-"DC:Title"
+"Warning: Advanced features (eras, groups, etc.) are available only with the "
+"layout \"Knightlab\" that should be set in the config of the block if needed."
 msgstr ""
+"Hişyarî: taybetmendiyên pêşketî (serdem, kom û hwd.) tenê bi sêwirana "
+"\"Knightlab\" re hene, ku divê heke pêwîst be di mîhengên blokê de bê danîn."
 
-#: config_form.php:27
-msgid "Item Description"
-msgstr ""
+#: view/common/block-layout/admin/timeline-form.phtml:33
+msgid "collapse"
+msgstr "veşêre"
 
-#: config_form.php:33
-msgid ""
-"The description field to use when displaying an item on a timeline. Default "
-"is DC:Description"
-msgstr ""
+#: data/scripts/upgrade.php:127
+msgid "The json is now built dynamically from the url /api/timeline."
+msgstr "Json niha bi awayekî dînamîk ji url-ya /api/timeline tê çêkirin."
 
-#: controllers/TimelinesController.php:78
-#, php-format
-msgid "The timeline \"%s\" was successfully added!"
-msgstr ""
-
-#: controllers/TimelinesController.php:86
-#, php-format
-msgid "The timeline \"%s\" was successfully changed!"
-msgstr ""
-
-#: controllers/TimelinesController.php:94
-#, php-format
-msgid "The timeline \"%s\" was successfully deleted!"
-msgstr ""
-
-#: controllers/TimelinesController.php:102
-#, php-format
-msgid ""
-"This will delete the timeline \"%s\" and its associated metadata. This will "
-"not delete any items associated with this timeline."
-msgstr ""
-
-#: forms/timeline.php:17
-msgid "A title for your timeline."
-msgstr ""
-
-#: forms/timeline.php:23
-msgid "A description for your timeline."
-msgstr ""
-
-#: forms/timeline.php:29
-msgid "Status"
-msgstr ""
-
-#: forms/timeline.php:30
-msgid "Whether the timeline is public or not."
-msgstr ""
-
-#: forms/timeline.php:37
-msgid "Whether the timeline is featured or not."
-msgstr ""
-
-#: forms/timeline.php:43
-msgid "Save Timeline"
-msgstr ""
-
-#: views/admin/timelines/add.php:7
-msgid "Neatline Time | Add a Timeline"
-msgstr ""
-
-#: views/admin/timelines/browse.php:7
-msgid "Neatline Time | Browse Timelines"
-msgstr ""
-
-#: views/admin/timelines/browse.php:16 views/admin/timelines/browse.php:53
-#: views/admin/timelines/browse.php:59
-msgid "Add a Timeline"
-msgstr ""
-
-#: views/admin/timelines/browse.php:34 views/admin/timelines/show.php:30
-msgid "Edit Metadata"
-msgstr ""
-
-#: views/admin/timelines/browse.php:37
-msgid "Edit Item Query"
-msgstr ""
-
-#: views/admin/timelines/browse.php:59
-msgid "There are no timelines."
-msgstr ""
-
-#: views/admin/timelines/edit.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Metadata"
-msgstr ""
-
-#: views/admin/timelines/query.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Items Query"
-msgstr ""
-
-#: views/admin/timelines/query.php:17 views/admin/timelines/show.php:21
+#: data/scripts/upgrade.php:214
 #, php-format
 msgid ""
-"The &#8220;%s&#8221; timeline displays items that match the following query:"
+"The setting \"heading\" was removed from blocks. A new block \"Heading\" "
+"(module BlockPlus) or \"Html\" was prepended to all blocks that had a filled "
+"heading. You may check pages for styles: %s"
 msgstr ""
+"Mîhenga \"heading\" ji blokan hate rakirin. Blokeke nû ya \"Heading\" "
+"(modula BlockPlus) an \"Html\" li pêşiya hemû blokên ku sernavê wan dagirtî "
+"bû hate zêdekirin. Hûn dikarin şêwazên rûpelan kontrol bikin: %s"
 
-#: views/admin/timelines/show.php:9
+#: data/scripts/upgrade.php:226
+msgid "timeline-simile-online"
+msgstr "timeline-simile-online"
+
+#: data/scripts/upgrade.php:227
+msgid "timeline-knightlab"
+msgstr "timeline-knightlab"
+
+#: data/scripts/upgrade.php:247
+msgid ""
+"It is now possible to add groups, eras and extra-markers, for example "
+"historical events, in timelines."
+msgstr ""
+"Niha mimkun e ku kom, serdem û nîşankerên din, wek bûyerên dîrokî, li xetên "
+"demê bên zêdekirin."
+
+#: data/scripts/upgrade.php:252
+msgid ""
+"The timeline for Knightlab has been updated to avoid a js transformation. "
+"Check if you used the output of the api directly."
+msgstr ""
+"Xeta demê ya Knightlab hate nûkirin da ku veguherîna js neyê kirin. Kontrol "
+"bikin ka we derana api rasterast bikar anîbû."
+
+#: data/scripts/upgrade.php:313
 #, php-format
-msgid "Neatline Time | %s"
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it. Matching templates: %s"
 msgstr ""
+"Rêça kevnbûyî \"timeline-block\" (ji bo url-ya \"/timeline/:block-id/"
+"events.json\") bi \"api/timeline\" hate guhertin. Heke we ew bikar anîbe, "
+"rûkarên xwe yên kevn kontrol bikin. Şablonên lihevhatî: %s"
 
-#: views/admin/timelines/show.php:20
-msgid "Items Query"
+#: data/scripts/upgrade.php:321
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it."
 msgstr ""
+"Rêça kevnbûyî \"timeline-block\" (ji bo url-ya \"/timeline/:block-id/"
+"events.json\") bi \"api/timeline\" hate guhertin. Heke we ew bikar anîbe, "
+"rûkarên xwe yên kevn kontrol bikin."
 
-#: views/admin/timelines/show.php:31
-msgid "Edit Items Query"
+#: data/scripts/upgrade.php:327
+msgid ""
+"It is now possible to add a timeline to an item set as a resource page block."
 msgstr ""
+"Niha mimkun e ku xeta demê wek bloka rûpela çavkaniyê li koma babetan bê "
+"zêdekirin."
 
-#: views/public/timelines/browse.php:7 views/public/timelines/browse.php:12
-msgid "Browse Timelines"
+#: data/scripts/upgrade.php:334
+msgid ""
+"It is now possible to fill slides for timeline exhibit with a spreadsheet "
+"(csv, tsv) formatted according to {link}Knightslab{link_end}."
 msgstr ""
+"Niha mimkun e ku slaytên pêşangeha xeta demê bi tabloyeke (csv, tsv) li gorî "
+"formata {link}Knightslab{link_end} bên dagirtin."
 
-#: views/public/timelines/browse.php:24
-msgid "You have no timelines."
+#: data/scripts/upgrade.php:401
+msgid "The settings for exhibits were improved. You may check pages: {json}"
 msgstr ""
+"Mîhengên pêşangehan hatin baştirkirin. Hûn dikarin rûpelan kontrol bikin: "
+"{json}"
 
-#: views/shared/exhibit_layouts/neatline-time/form.php:8
-msgid "Select a timeline"
+#: data/scripts/upgrade.php:409
+msgid ""
+"It is now possible to fill a resource, asset or external url as main content "
+"or background for timeline exhibit."
 msgstr ""
+"Niha mimkun e ku çavkaniyek, pelek an url-yeke derveyî wek naveroka sereke "
+"an paşxane ji bo pêşangeha xeta demê bê danîn."
+
+#: data/scripts/upgrade.php:414
+msgid ""
+"Furthermore, the file can be a native standard spreadsheet file (ods, "
+"OpenDocument Spreadsheet), avoiding issues with encoding and end of lines "
+"and allowing cells with multilines."
+msgstr ""
+"Wekî din, pel dikare pelê tabloyê yê standard ê xwecihî be (ods, "
+"OpenDocument Spreadsheet), ku pirsgirêkên kodkirinê û dawiya rêzan nahêle û "
+"destûrê dide şaneyên pirrêzî."
+
+#: data/scripts/upgrade.php:421
+msgid ""
+"It is now possible to define a configuration for resource block in main "
+"settings."
+msgstr ""
+"Niha mimkun e ku di mîhengên sereke de veavakirinek ji bo bloka çavkaniyê bê "
+"diyarkirin."
+
+#: data/scripts/upgrade.php:428
+msgid ""
+"It is now possible to use value annotations as date source for timeline and "
+"timeline exhibit blocks."
+msgstr ""
+"Niha mimkun e ku şîroveyên nirxan wek çavkaniya dîrokê ji bo blokên xeta "
+"demê û pêşangeha xeta demê bên bikaranîn."
+
+#: data/scripts/upgrade.php:433
+msgid ""
+"The module {link}DataTypeEdtf{link_end} (Extended Date/Time Format) is now "
+"fully supported: dates, intervals, seasons, centuries (17XX), and decades "
+"(192X) are rendered natively without spurious times."
+msgstr ""
+"Modula {link}DataTypeEdtf{link_end} (Extended Date/Time Format) niha bi "
+"tevahî tê piştgirîkirin: dîrok, navber, demsal, sedsal (17XX) û dehsal "
+"(192X) bi awayekî xwecihî bê demjimêrên derewîn têne nîşandan."
+
+#: data/scripts/upgrade.php:445
+msgid ""
+"The values of the timelines are now displayed in the language of the site "
+"when the site setting \"Filter values based on site locale\" is set."
+msgstr ""
+"Nirxên xetên demê niha bi zimanê malperê têne nîşandan dema ku mîhenga "
+"malperê \"Nirxan li gorî zimanê malperê parzûn bike\" çalak be."
+
+#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+msgid "Timeline (for resource blocks)"
+msgstr "Xeta demê (ji bo blokên çavkaniyê)"
+
+#: src/Form/SettingsFieldset.php:32
+msgid "Library"
+msgstr "Pirtûkxane"
+
+#: src/Form/SettingsFieldset.php:34
+msgid "Knightlab TimelineJS"
+msgstr "Knightlab TimelineJS"
+
+#: src/Form/SettingsFieldset.php:35
+msgid "Simile Timeline"
+msgstr "Xeta demê ya Simile"
+
+#: src/Form/SettingsFieldset.php:48 src/Form/TimelineFieldset.php:37
+msgid "Item title"
+msgstr "Sernavê babetê"
+
+#: src/Form/SettingsFieldset.php:52 src/Form/SettingsFieldset.php:71
+#: src/Form/TimelineFieldset.php:41 src/Form/TimelineFieldset.php:59
+msgid "Automatic"
+msgstr "Bixweber"
+
+#: src/Form/SettingsFieldset.php:59 src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:94 src/Form/SettingsFieldset.php:111
+#: src/Form/SettingsFieldset.php:127 src/Form/SettingsFieldset.php:144
+#: src/Form/SettingsFieldset.php:207 src/Form/TimelineExhibitFieldset.php:34
+#: src/Form/TimelineExhibitFieldset.php:51
+#: src/Form/TimelineExhibitFieldset.php:66
+#: src/Form/TimelineExhibitFieldset.php:83
+#: src/Form/TimelineExhibitFieldset.php:98 src/Form/TimelineFieldset.php:48
+#: src/Form/TimelineFieldset.php:66 src/Form/TimelineFieldset.php:81
+#: src/Form/TimelineFieldset.php:97 src/Form/TimelineFieldset.php:112
+#: src/Form/TimelineFieldset.php:128 src/Form/TimelineFieldset.php:188
+msgid "Select a property…"
+msgstr "Taybetmendiyekê hilbijêre…"
+
+#: src/Form/SettingsFieldset.php:67 src/Form/TimelineFieldset.php:55
+msgid "Item description"
+msgstr "Danasîna babetê"
+
+#: src/Form/SettingsFieldset.php:86 src/Form/TimelineFieldset.php:73
+msgid "Item date"
+msgstr "Dîroka babetê"
+
+#: src/Form/SettingsFieldset.php:102 src/Form/TimelineFieldset.php:88
+msgid "Item date: value annotation property"
+msgstr "Dîroka babetê: taybetmendiya şîroveya nirxê"
+
+#: src/Form/SettingsFieldset.php:103 src/Form/TimelineFieldset.php:89
+msgid ""
+"If set, the date will be extracted from the value annotation of the item "
+"date property above."
+msgstr ""
+"Heke hatibe danîn, dîrok dê ji şîroveya nirxê ya taybetmendiya dîroka babetê "
+"ya li jor bê derxistin."
+
+#: src/Form/SettingsFieldset.php:119 src/Form/TimelineFieldset.php:104
+msgid "Item end date"
+msgstr "Dîroka dawiyê ya babetê"
+
+#: src/Form/SettingsFieldset.php:120 src/Form/TimelineFieldset.php:105
+msgid "If set, the process will use the other date as a start date."
+msgstr ""
+"Heke hatibe danîn, pêvajo dê dîroka din wek dîroka destpêkê bikar bîne."
+
+#: src/Form/SettingsFieldset.php:135 src/Form/TimelineFieldset.php:119
+msgid "Item end date: value annotation property"
+msgstr "Dîroka dawiyê ya babetê: taybetmendiya şîroveya nirxê"
+
+#: src/Form/SettingsFieldset.php:136 src/Form/TimelineFieldset.php:120
+msgid ""
+"If set, the end date will be extracted from the value annotation of the item "
+"end date property above."
+msgstr ""
+"Heke hatibe danîn, dîroka dawiyê dê ji şîroveya nirxê ya taybetmendiya "
+"dîroka dawiyê ya babetê ya li jor bê derxistin."
+
+#: src/Form/SettingsFieldset.php:152 src/Form/TimelineExhibitFieldset.php:106
+#: src/Form/TimelineFieldset.php:135
+msgid "Metadata to append for custom timeline"
+msgstr "Metadaneyên ji bo zêdekirina li xeta demê ya taybet"
+
+#: src/Form/SettingsFieldset.php:157 src/Form/SettingsFieldset.php:180
+#: src/Form/TimelineExhibitFieldset.php:111
+#: src/Form/TimelineExhibitFieldset.php:133 src/Form/TimelineFieldset.php:140
+#: src/Form/TimelineFieldset.php:162
+msgid "Resource class label"
+msgstr "Etîketa çîna çavkaniyê"
+
+#: src/Form/SettingsFieldset.php:167 src/Form/SettingsFieldset.php:190
+#: src/Form/TimelineExhibitFieldset.php:121
+#: src/Form/TimelineExhibitFieldset.php:143 src/Form/TimelineFieldset.php:150
+#: src/Form/TimelineFieldset.php:172
+msgid "Select a metadata…"
+msgstr "Metadaneyekê hilbijêre…"
+
+#: src/Form/SettingsFieldset.php:175 src/Form/TimelineExhibitFieldset.php:128
+#: src/Form/TimelineFieldset.php:157
+msgid "Metadata to use as group"
+msgstr "Metadaneya ku wek kom bê bikaranîn"
+
+#: src/Form/SettingsFieldset.php:198 src/Form/TimelineFieldset.php:179
+msgid "Group: value annotation property"
+msgstr "Kom: taybetmendiya şîroveya nirxê"
+
+#: src/Form/SettingsFieldset.php:199 src/Form/TimelineFieldset.php:180
+msgid ""
+"If set, the group will be extracted from the value annotation of the group "
+"property above."
+msgstr ""
+"Heke hatibe danîn, kom dê ji şîroveya nirxê ya taybetmendiya komê ya li jor "
+"bê derxistin."
+
+#: src/Form/SettingsFieldset.php:215 src/Form/TimelineExhibitFieldset.php:150
+#: src/Form/TimelineFieldset.php:195
+msgid "Default group"
+msgstr "Koma standard"
+
+#: src/Form/SettingsFieldset.php:227 src/Form/TimelineFieldset.php:207
+msgid "Render year"
+msgstr "Nîşandana salê"
+
+#: src/Form/SettingsFieldset.php:228 src/Form/TimelineFieldset.php:208
+msgid ""
+"When a date is a single year, like \"1066\", the value should be interpreted "
+"to be displayed on the timeline."
+msgstr ""
+"Dema ku dîrokek tenê salek be, wek \"1066\", divê nirx bê şîrovekirin da ku "
+"li ser xeta demê bê nîşandan."
+
+#: src/Form/SettingsFieldset.php:230 src/Form/TimelineFieldset.php:210
+msgid "Pick first January"
+msgstr "1ê Çileya Paşîn hilbijêre"
+
+#: src/Form/SettingsFieldset.php:231 src/Form/TimelineFieldset.php:211
+msgid "Pick first July"
+msgstr "1ê Tîrmehê hilbijêre"
+
+#: src/Form/SettingsFieldset.php:232 src/Form/TimelineFieldset.php:212
+msgid "Mark entire year"
+msgstr "Tevahiya salê nîşan bike"
+
+#: src/Form/SettingsFieldset.php:233 src/Form/TimelineFieldset.php:213
+msgid "Skip the resource"
+msgstr "Çavkaniyê derbas bike"
+
+#: src/Form/SettingsFieldset.php:245 src/Form/TimelineFieldset.php:224
+msgid "Center date"
+msgstr "Dîroka navendê"
+
+#: src/Form/SettingsFieldset.php:246 src/Form/TimelineFieldset.php:225
+msgid ""
+"Set the default center date for the timeline. The format should be \"YYYY-MM-"
+"DD\". An empty value means \"now\", \"0000-00-00\" the earliest date, and "
+"\"9999-99-99\" the latest date."
+msgstr ""
+"Dîroka navendê ya standard ji bo xeta demê diyar bike. Divê format \"YYYY-MM-"
+"DD\" be. Nirxeke vala tê wateya \"niha\", \"0000-00-00\" dîroka herî kevn û "
+"\"9999-99-99\" dîroka herî dawî."
+
+#: src/Form/SettingsFieldset.php:260 src/Form/TimelineExhibitFieldset.php:176
+#: src/Form/TimelineFieldset.php:238
+msgid "Eras/Periods"
+msgstr "Serdem/Qonax"
+
+#: src/Form/SettingsFieldset.php:261 src/Form/TimelineExhibitFieldset.php:177
+#: src/Form/TimelineFieldset.php:239
+msgid ""
+"Write one era by line like \"Summer 2024 = 2024-06-20/2024-09-21\". Year can "
+"be set alone. Require Knightlab."
+msgstr ""
+"Di her rêzekê de serdemekê binivîse, wek \"Havîna 2024 = "
+"2024-06-20/2024-09-21\". Sal dikare bi tenê bê danîn. Knightlab pêwîst e."
+
+#: src/Form/SettingsFieldset.php:275 src/Form/TimelineExhibitFieldset.php:190
+#: src/Form/TimelineFieldset.php:252
+msgid "Markers for well-known or extra events"
+msgstr "Nîşankerên ji bo bûyerên naskirî an yên din"
+
+#: src/Form/SettingsFieldset.php:276 src/Form/TimelineExhibitFieldset.php:191
+#: src/Form/TimelineFieldset.php:253
+msgid ""
+"Write one markers by line like \"Night of the 4th August = 1789-08-04 = "
+"Abolition of feudalism in France\". Year can be set alone. Require Knightlab."
+msgstr ""
+"Di her rêzekê de nîşankerekê binivîse, wek \"Şeva 4ê Tebaxê = 1789-08-04 = "
+"Rakirina feodalîzmê li Fransayê\". Sal dikare bi tenê bê danîn. Knightlab "
+"pêwîst e."
+
+#: src/Form/SettingsFieldset.php:295 src/Form/TimelineFieldset.php:271
+msgid "Thumbnail to use"
+msgstr "Wêneyê biçûk ê ku bê bikaranîn"
+
+#: src/Form/SettingsFieldset.php:297 src/Form/TimelineFieldset.php:273
+msgid "Square"
+msgstr "Çargoşe"
+
+#: src/Form/SettingsFieldset.php:299 src/Form/TimelineFieldset.php:275
+msgid "Large"
+msgstr "Mezin"
+
+#: src/Form/SettingsFieldset.php:300 src/Form/TimelineFieldset.php:276
+msgid "Original (not recommended)"
+msgstr "Orîjînal (nayê pêşniyarkirin)"
+
+#: src/Form/SettingsFieldset.php:313 src/Form/TimelineFieldset.php:288
+msgid "Use the specific thumbnail of the resource if any"
+msgstr "Heke hebe, wêneyê biçûk ê taybet ê çavkaniyê bikar bîne"
+
+#: src/Form/SettingsFieldset.php:325 src/Form/TimelineFieldset.php:299
+msgid "Timeline viewer params"
+msgstr "Parametreyên nîşandera xeta demê"
+
+#: src/Form/SettingsFieldset.php:326 src/Form/TimelineExhibitFieldset.php:210
+#: src/Form/TimelineFieldset.php:300
+msgid ""
+"Set the default params of the viewer as json, or let empty for the included "
+"default."
+msgstr ""
+"Parametreyên standard ên nîşanderê wek json diyar bike, an vala bihêle da ku "
+"yên standard ên tê de bên bikaranîn."
+
+#: src/Form/SettingsFieldset.php:339 src/Form/TimelineExhibitFieldset.php:223
+#: src/Form/TimelineFieldset.php:312
+msgid "Open links in current browse tab"
+msgstr "Girêdanan di taba heyî ya gerokê de veke"
+
+#: src/Form/TimelineExhibitFieldset.php:26
+msgid "Start date property"
+msgstr "Taybetmendiya dîroka destpêkê"
+
+#: src/Form/TimelineExhibitFieldset.php:27
+msgid "Date to use from the attachement when no date is set."
+msgstr "Dîroka ji pêvekê ku bê bikaranîn dema dîrok nehatibe danîn."
+
+#: src/Form/TimelineExhibitFieldset.php:42
+msgid "Start date: value annotation property"
+msgstr "Dîroka destpêkê: taybetmendiya şîroveya nirxê"
+
+#: src/Form/TimelineExhibitFieldset.php:43
+msgid ""
+"If set, the start date will be extracted from the value annotation of the "
+"start date property above."
+msgstr ""
+"Heke hatibe danîn, dîroka destpêkê dê ji şîroveya nirxê ya taybetmendiya "
+"dîroka destpêkê ya li jor bê derxistin."
+
+#: src/Form/TimelineExhibitFieldset.php:58
+msgid "End date property"
+msgstr "Taybetmendiya dîroka dawiyê"
+
+#: src/Form/TimelineExhibitFieldset.php:59
+msgid "End date to use from the attachement when no end date is set."
+msgstr ""
+"Dîroka dawiyê ya ji pêvekê ku bê bikaranîn dema dîroka dawiyê nehatibe danîn."
+
+#: src/Form/TimelineExhibitFieldset.php:74
+msgid "End date: value annotation property"
+msgstr "Dîroka dawiyê: taybetmendiya şîroveya nirxê"
+
+#: src/Form/TimelineExhibitFieldset.php:75
+msgid ""
+"If set, the end date will be extracted from the value annotation of the end "
+"date property above."
+msgstr ""
+"Heke hatibe danîn, dîroka dawiyê dê ji şîroveya nirxê ya taybetmendiya "
+"dîroka dawiyê ya li jor bê derxistin."
+
+#: src/Form/TimelineExhibitFieldset.php:90
+msgid "Credit property"
+msgstr "Taybetmendiya krediyê"
+
+#: src/Form/TimelineExhibitFieldset.php:91
+msgid ""
+"Credit to use from the attachement when no credit is set (generally creator "
+"or rights)."
+msgstr ""
+"Krediya ji pêvekê ku bê bikaranîn dema kredî nehatibe danîn (bi gelemperî "
+"afirîner an maf)."
+
+#: src/Form/TimelineExhibitFieldset.php:161
+msgid "Scale"
+msgstr "Pîvan"
+
+#: src/Form/TimelineExhibitFieldset.php:163
+msgid "Human"
+msgstr "Mirovî"
+
+#: src/Form/TimelineExhibitFieldset.php:164
+msgid "Cosmological"
+msgstr "Kozmolojîk"
+
+#: src/Form/TimelineExhibitFieldset.php:237
+msgid ""
+"Spreadsheet filename or url (csv or tsv) to fill following exhibit slides "
+"automatically"
+msgstr ""
+"Navê pelê tabloyê an url (csv an tsv) ji bo dagirtina bixweber a slaytên "
+"pêşangehê yên li pey"
+
+#: src/Form/TimelineExhibitFieldset.php:238
+msgid ""
+"Spreadsheet filename or url (ods, csv or tsv) to fill following exhibit "
+"slides automatically"
+msgstr ""
+"Navê pelê tabloyê an url (ods, csv an tsv) ji bo dagirtina bixweber a "
+"slaytên pêşangehê yên li pey"
+
+#: src/Form/TimelineExhibitFieldset.php:239
+msgid ""
+"The file may be uploaded via the module Easy Admin or an url.\n"
+"The column \"Media\" may be a numeric item or media id,  asset/xxx, any url "
+"to a media, or a item identifier (Dublin Core).\n"
+"When Media is a resource, other columns will be filled when empty (title, "
+"description, dates).\n"
+"Warning: when a valid file is uploaded, all existing slides will be "
+"replaced. The page should be saved to regenerate slides."
+msgstr ""
+"Pel dikare bi rêya modula Easy Admin an url-yekê bê barkirin.\n"
+"Stûna \"Media\" dikare nasnameya hejmarî ya babetekê an medyayekê, asset/"
+"xxx, her url-yeke medyayekê, an nasnameyeke babetê (Dublin Core) be.\n"
+"Dema ku Media çavkaniyek be, stûnên din dema vala bin dê bên dagirtin "
+"(sernav, danasîn, dîrok).\n"
+"Hişyarî: dema pelekî derbasdar bê barkirin, hemû slaytên heyî dê bên "
+"guhertin. Divê rûpel bê tomarkirin da ku slayt ji nû ve bên çêkirin."
+
+#: src/Form/TimelineExhibitFieldset.php:258
+msgid "Slides"
+msgstr "Slayt"
+
+#: src/Form/TimelineExhibitFieldset.php:284
+msgid "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+msgstr "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+
+#: src/Form/TimelineExhibitFieldset.php:315
+msgid "Main content: Resource"
+msgstr "Naveroka sereke: Çavkanî"
+
+#: src/Form/TimelineExhibitFieldset.php:328
+msgid "Main content: Or asset"
+msgstr "Naveroka sereke: An pel"
+
+#: src/Form/TimelineExhibitFieldset.php:338
+msgid "Main content: Or external media"
+msgstr "Naveroka sereke: An medyaya derveyî"
+
+#: src/Form/TimelineExhibitFieldset.php:353
+msgid "Era"
+msgstr "Serdem"
+
+#: src/Form/TimelineExhibitFieldset.php:366
+msgid "Start date"
+msgstr "Dîroka destpêkê"
+
+#: src/Form/TimelineExhibitFieldset.php:379
+msgid "Display date for start"
+msgstr "Dîroka nîşandanê ji bo destpêkê"
+
+#: src/Form/TimelineExhibitFieldset.php:389
+msgid "End date"
+msgstr "Dîroka dawiyê"
+
+#: src/Form/TimelineExhibitFieldset.php:402
+msgid "Display date for end"
+msgstr "Dîroka nîşandanê ji bo dawiyê"
+
+#: src/Form/TimelineExhibitFieldset.php:412
+msgid "Display main date"
+msgstr "Dîroka sereke ya nîşandanê"
+
+#: src/Form/TimelineExhibitFieldset.php:422
+msgid "Headline"
+msgstr "Sernavê sereke"
+
+#: src/Form/TimelineExhibitFieldset.php:454
+msgid "Credit"
+msgstr "Kredî"
+
+#: src/Form/TimelineExhibitFieldset.php:466
+msgid "Background: Resource"
+msgstr "Paşxane: Çavkanî"
+
+#: src/Form/TimelineExhibitFieldset.php:479
+msgid "Background: Or asset"
+msgstr "Paşxane: An pel"
+
+#: src/Form/TimelineExhibitFieldset.php:489
+msgid "Background: Or external file"
+msgstr "Paşxane: An pelê derveyî"
+
+#: src/Form/TimelineExhibitFieldset.php:501
+msgid "Background: Or color"
+msgstr "Paşxane: An reng"
+
+#: src/Form/TimelineExhibitFieldset.php:502
+msgid "A css color as hexadecimal or keyword."
+msgstr "Rengekî css wek heksadesîmal an peyva sereke."
+
+#: src/Form/TimelineExhibitFieldset.php:524
+msgid "Add another slide"
+msgstr "Slaytekî din zêde bike"
+
+#: src/Form/TimelineExhibitFieldset.php:535
+msgid "Remove this slide"
+msgstr "Vî slaytî rake"
+
+#: src/Form/TimelineFieldset.php:22
+msgid "Search pool query"
+msgstr "Lêpirsîna hewza lêgerînê"
+
+#: src/Form/TimelineFieldset.php:23
+msgid ""
+"Restrict timeline to a particular subset of resources, for example a site."
+msgstr "Xeta demê bi beşeke taybet a çavkaniyan sînordar bike, wek malperekê."
+
+#: src/Controller/ApiController.php:91
+msgid "A well-formed url or a query is needed to get a timeline."
+msgstr "Ji bo wergirtina xeta demê url-yeke rast an lêpirsînek pêwîst e."
+
+#: src/Controller/ApiController.php:101
+msgid "Block or resource not found"
+msgstr "Blok an çavkanî nehate dîtin"
+
+#: src/Controller/ApiController.php:125
+#, php-format
+msgid "Id %d is not a timeline."
+msgstr "Id %d ne xeta demê ye."
+
+#: src/Site/ResourcePageBlockLayout/Timeline.php:16
+#: src/Site/BlockLayout/Timeline.php:41
+msgid "Timeline"
+msgstr "Xeta demê"
+
+#: src/Site/ResourcePageBlockLayout/TimelineKnightlab.php:16
+msgid "Timeline (Knightlab)"
+msgstr "Xeta demê (Knightlab)"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:93
+msgid "Timeline Exhibit"
+msgstr "Pêşangeha xeta demê"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:522
+msgid "A spreadsheet file path was set, but the Easy Admin is not enabled."
+msgstr "Rêça pelê tabloyê hate danîn, lê modula Easy Admin ne çalak e."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:524
+msgid ""
+"The spreadsheet file path cannot contains a double \".\" in its path for "
+"security."
+msgstr ""
+"Ji ber ewlehiyê, rêça pelê tabloyê nikare du \".\" li pey hev bihewîne."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:526
+msgid "The spreadsheet file path contains forbidden characters."
+msgstr "Rêça pelê tabloyê tîpên qedexe dihewîne."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:530
+msgid "The spreadsheet file is not readable."
+msgstr "Pelê tabloyê nayê xwendin."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:532
+msgid "The spreadsheet file is empty."
+msgstr "Pelê tabloyê vala ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:587
+msgid ""
+"The exact list of 19 headers of a Knightlab spreadsheet should be used: "
+"check {list}."
+msgstr ""
+"Divê lîsteya rast a 19 sernivîsên tabloya Knightlab bê bikaranîn: li {list} "
+"binêre."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:603
+msgid "Spreadsheet row #{index}: The cell content is invalid: {content}"
+msgstr "Rêza tabloyê #{index}: Naveroka şaneyê ne derbasdar e: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:616
+msgid "Spreadsheet row #{index}: The Media \"{media}\" is an unknown resource."
+msgstr "Rêza tabloyê #{index}: Media \"{media}\" çavkaniyeke nenas e."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:627
+msgid "Spreadsheet row #{index}: The asset \"{asset}\" is unknown."
+msgstr "Rêza tabloyê #{index}: Pel \"{asset}\" nenas e."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:668
+msgid "Spreadsheet row #{index}: column Media is invalid: {content}"
+msgstr "Rêza tabloyê #{index}: stûna Media ne derbasdar e: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:685
+msgid "Spreadsheet row #{index}: The Type \"{type}\" is unmanaged."
+msgstr "Rêza tabloyê #{index}: Cureyê \"{type}\" nayê piştgirîkirin."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:698
+msgid ""
+"Spreadsheet row #{index}: The start month \"{month}\" is set, but the year "
+"is empty."
+msgstr ""
+"Rêza tabloyê #{index}: Meha destpêkê \"{month}\" hatiye danîn, lê sal vala "
+"ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:704
+msgid ""
+"Spreadsheet row #{index}: The start day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Rêza tabloyê #{index}: Roja destpêkê \"{day}\" hatiye danîn, lê meh vala ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:710
+msgid ""
+"Spreadsheet row #{index}: The start time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Rêza tabloyê #{index}: Demjimêra destpêkê \"{time}\" hatiye danîn, lê roj "
+"vala ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:729
+msgid ""
+"Spreadsheet row #{index}: The end month \"{month}\" is set, but the year is "
+"empty."
+msgstr ""
+"Rêza tabloyê #{index}: Meha dawiyê \"{month}\" hatiye danîn, lê sal vala ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:735
+msgid ""
+"Spreadsheet row #{index}: The end day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Rêza tabloyê #{index}: Roja dawiyê \"{day}\" hatiye danîn, lê meh vala ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:741
+msgid ""
+"Spreadsheet row #{index}: The end time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Rêza tabloyê #{index}: Demjimêra dawiyê \"{time}\" hatiye danîn, lê roj vala "
+"ye."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:761
+msgid "Spreadsheet row #{index}: A start year is required, except for title."
+msgstr "Rêza tabloyê #{index}: Sala destpêkê pêwîst e, ji bilî sernavê."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:770
+msgid ""
+"Spreadsheet row #{index}: A slide with type \"Era\" should have a start and "
+"an end date."
+msgstr ""
+"Rêza tabloyê #{index}: Divê slaytekî bi cureyê \"Serdem\" dîroka destpêkê û "
+"dîroka dawiyê hebe."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:808
+msgid "Spreadsheet row #{index}: column Background is invalid: {content}"
+msgstr "Rêza tabloyê #{index}: stûna Background ne derbasdar e: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:834
+msgid ""
+"The support of OpenDocument Spreadsheet requires php version 8.1 or greater."
+msgstr ""
+"Piştgiriya OpenDocument Spreadsheet guhertoya php 8.1 an nûtir hewce dike."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:940
+msgid "Some headers are duplicated."
+msgstr "Hin sernivîs dubare ne."
+
+#: src/Site/BlockLayout/Timeline.php:89
+msgid ""
+"The config of the Timeline viewer is not a valid json object. Nevertheless, "
+"the data are saved and it will be passed as it."
+msgstr ""
+"Veavakirina nîşandera xeta demê ne objeyeke json a derbasdar e. Lê dîsa jî, "
+"dane têne tomarkirin û dê wek xwe bên derbaskirin."
+
+#: config/module.config.php:30
+msgid "Simile (use internal assets)"
+msgstr "Simile (pelên herêmî bikar tîne)"
+
+#: config/module.config.php:31
+msgid "Simile online (use online js/css)"
+msgstr "Simile serhêl (js/css a serhêl bikar tîne)"
+
+#: config/module.config.php:32
+msgid "Knightlab"
+msgstr "Knightlab"

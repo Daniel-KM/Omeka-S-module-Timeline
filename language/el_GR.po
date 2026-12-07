@@ -4,185 +4,973 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: NeatlineTime\n"
-"Report-Msgid-Bugs-To: http://github.com/scholarslab/NeatlineTime/issues\n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: 2018-12-24 12:42+0200\n"
+"Last-Translator: \n"
 "Language-Team: \n"
+"Language: el_GR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 1.8.8\n"
-"Last-Translator: \n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Language: el_GR\n"
 
-#: NeatlineTimePlugin.php:205
+#: data/scripts/upgrade.php:42 Module.php:62
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Η μονάδα %1$s πρέπει να αναβαθμιστεί στην έκδοση %2$s ή νεότερη."
+
+#: data/scripts/upgrade.php:46 data/scripts/upgrade.php:61
+#: data/scripts/upgrade.php:318
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Λείπει μια προϋπόθεση. Δεν είναι δυνατή η αναβάθμιση."
+
+#: data/scripts/upgrade.php:53 Module.php:54
+#, php-format
+msgid "The module %1$s requires PHP %2$s or later."
+msgstr "Η μονάδα %1$s απαιτεί PHP %2$s ή νεότερη."
+
+#: src/Controller/ApiController.php:269
+msgid "Method Not Allowed"
+msgstr "Η μέθοδος δεν επιτρέπεται"
+
+#: src/Mvc/Controller/Plugin/AbstractTimelineData.php:262
+#: src/Mvc/Controller/Plugin/TimelineExhibitData.php:263
+msgid "Events"
+msgstr "Γεγονότα"
+
+#: view/common/block-layout/admin/timeline-form.phtml:19
 msgid ""
-"<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
-"          will remove all custom Timeline records."
+"Items can be selected in the whole base or in a limited list via the query "
+"below."
 msgstr ""
-"<strong>Προειδοποιηση</strong>: Απεγκαθιστώντας το πρόσθετο Neatline Time\n"
-"          θα απομακρύνει όλες τις εγγραφές του Χρονολογίου."
+"Τα αντικείμενα μπορούν να επιλεγούν από ολόκληρη τη βάση ή από μια "
+"περιορισμένη λίστα μέσω του παρακάτω ερωτήματος."
 
-#: NeatlineTimePlugin.php:273 NeatlineTimePlugin.php:294
-#: NeatlineTimePlugin.php:340
-msgid "Neatline Time"
-msgstr "Χρονολόγια"
+#: view/common/block-layout/admin/timeline-form.phtml:20
+msgid "The default item pool is the current site one."
+msgstr ""
+"Η προεπιλεγμένη δεξαμενή αντικειμένων είναι αυτή του τρέχοντος ιστοτόπου."
 
-#: NeatlineTimePlugin.php:341
-msgid "Embed a NeatlineTime timeline."
-msgstr "Ενσωματώστε ένα Χρονολόγιο."
+#: view/common/block-layout/admin/timeline-form.phtml:21
+msgid "Items without a date are automatically filtered."
+msgstr "Τα αντικείμενα χωρίς ημερομηνία φιλτράρονται αυτόματα."
 
-#: config_form.php:2
-msgid "Item Date"
-msgstr "Ημερομηνία τεκμηρίου"
+#: view/common/block-layout/admin/timeline-form.phtml:23
+#, php-format
+msgid "There are currently %s items in this timeline’s pool."
+msgstr ""
+"Υπάρχουν αυτή τη στιγμή %s αντικείμενα στη δεξαμενή αυτού του χρονολογίου."
 
-#: config_form.php:8
+#: view/common/block-layout/admin/timeline-form.phtml:27
 msgid ""
-"The date field to use to retrieve and display items on a timeline. Default "
-"is DC:Date."
+"There are more than 100 items, so the timeline won’t be usable and may "
+"display slowly or causes an overload. It is recommended to limit pool with "
+"the query below."
 msgstr ""
-"Το πεδίο της ημερομηνίας που χρησιμοποιείται για να ανακτά και να "
-"παρουσιάζει τεκμήρια σε ένα χρονολόγιο. Προεπιλεγμένο είναι το πεδίο DC:"
-"Date."
+"Υπάρχουν περισσότερα από 100 αντικείμενα, επομένως το χρονολόγιο δεν θα "
+"είναι εύχρηστο και ενδέχεται να εμφανίζεται αργά ή να προκαλέσει "
+"υπερφόρτωση. Συνιστάται να περιορίσετε τη δεξαμενή με το παρακάτω ερώτημα."
 
-#: config_form.php:14
-msgid "Item Title"
-msgstr "Τίτλος Τεκμηρίου"
-
-#: config_form.php:21
+#: view/common/block-layout/admin/timeline-form.phtml:31
 msgid ""
-"The title field to use when displaying an item on a timeline. Default is DC:"
-"Title"
+"Warning: Advanced features (eras, groups, etc.) are available only with the "
+"layout \"Knightlab\" that should be set in the config of the block if needed."
 msgstr ""
-"Το πεδίο τίτλου που χρησιμοποιείται για να εμφανίζεται σε ένα τεκμήριο "
-"ενόςχρονολογίου. Προεπιλεγμένο πεδίο είναι το DC:Title. "
+"Προσοχή: οι προηγμένες λειτουργίες (εποχές, ομάδες κ.λπ.) είναι διαθέσιμες "
+"μόνο με τη διάταξη \"Knightlab\", η οποία πρέπει να οριστεί στις ρυθμίσεις "
+"του μπλοκ, αν χρειάζεται."
 
-#: config_form.php:27
-msgid "Item Description"
-msgstr "Περιγραφή τεκμηρίου"
+#: view/common/block-layout/admin/timeline-form.phtml:33
+msgid "collapse"
+msgstr "σύμπτυξη"
 
-#: config_form.php:33
-msgid ""
-"The description field to use when displaying an item on a timeline. Default "
-"is DC:Description"
-msgstr ""
-"Το πεδίο περιγραφής που χρησιμοποιείται για να εμφανίζεται σε ένα τεκμήριο "
-"ενός χρονολογίου. Προεπιλεγμένο πεδίο είναι το DC:Description."
+#: data/scripts/upgrade.php:127
+msgid "The json is now built dynamically from the url /api/timeline."
+msgstr "Το json δημιουργείται πλέον δυναμικά από το url /api/timeline."
 
-#: controllers/TimelinesController.php:78
-#, php-format
-msgid "The timeline \"%s\" was successfully added!"
-msgstr "Το χρονολόγιο \"%s\" προστέθηκε επιτυχώς!"
-
-#: controllers/TimelinesController.php:86
-#, php-format
-msgid "The timeline \"%s\" was successfully changed!"
-msgstr "Το χρονολόγιο \"%s\" άλλαξε επιτυχώς!"
-
-#: controllers/TimelinesController.php:94
-#, php-format
-msgid "The timeline \"%s\" was successfully deleted!"
-msgstr "Το χρονολόγιο \"%s\" διεγράφη επιτυχώς!"
-
-#: controllers/TimelinesController.php:102
-#, php-format
-msgid ""
-"This will delete the timeline \"%s\" and its associated metadata. This will "
-"not delete any items associated with this timeline."
-msgstr ""
-"Αυτή η πράξη θα διαγράψει το χρονολόγιο \"%s\" και τα μεταδεδομένα του. "
-"Αυτή η ενέργεια δεν θα διαγράψει κάποιο από τα τεκμήρια που συνδέονται με "
-"το χρονολόγιο αυτό."
-
-#: forms/timeline.php:17
-msgid "A title for your timeline."
-msgstr "Ένας τίτλος για το χρονολόγιο."
-
-#: forms/timeline.php:23
-msgid "A description for your timeline."
-msgstr "Μια περιγραφή για το χρονολογιό."
-
-#: forms/timeline.php:29
-msgid "Status"
-msgstr "Κατάσταση δημοσίευσης"
-
-#: forms/timeline.php:30
-msgid "Whether the timeline is public or not."
-msgstr "Εάν αυτό το χρονολόγιο είναι δημόσιο ή όχι."
-
-#: forms/timeline.php:37
-msgid "Whether the timeline is featured or not."
-msgstr "Εάν το χρονολόγιο θα είναι προτεινόμενο ή όχι."
-
-#: forms/timeline.php:43
-msgid "Save Timeline"
-msgstr "Αποθηκεύστε"
-
-#: views/admin/timelines/add.php:7
-msgid "Neatline Time | Add a Timeline"
-msgstr "Χρονολόγια | Προσθέστε ένα Χρονολόγιο"
-
-#: views/admin/timelines/browse.php:7
-msgid "Neatline Time | Browse Timelines"
-msgstr "Χρονολόγια | Περιηγηθείτε σε Χρονολόγια"
-
-#: views/admin/timelines/browse.php:16 views/admin/timelines/browse.php:53
-#: views/admin/timelines/browse.php:59
-msgid "Add a Timeline"
-msgstr "Προσθέστε ενα Χρονολόγιο."
-
-#: views/admin/timelines/browse.php:34 views/admin/timelines/show.php:34
-msgid "Edit Metadata"
-msgstr "Επεξεργαστείτε τα μεταδεδομένα"
-
-#: views/admin/timelines/browse.php:37
-msgid "Edit Item Query"
-msgstr "Επεξεργαστείτε το ερώτημα."
-
-#: views/admin/timelines/browse.php:59
-msgid "There are no timelines."
-msgstr "Δεν υπάρχουν χρονολόγια"
-
-#: views/admin/timelines/edit.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Metadata"
-msgstr "Χρονολόγιο | Επεξεργαστείτε τα μεταδεδομένα του \"%s\""
-
-#: views/admin/timelines/query.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Items Query"
-msgstr "Χρονολόγιο | Επεξεργαστείτε το ερώτημα για το \"%s\""
-
-#: views/admin/timelines/query.php:20 views/admin/timelines/show.php:24
+#: data/scripts/upgrade.php:214
 #, php-format
 msgid ""
-"The &#8220;%s&#8221; timeline displays items that match the following query:"
+"The setting \"heading\" was removed from blocks. A new block \"Heading\" "
+"(module BlockPlus) or \"Html\" was prepended to all blocks that had a filled "
+"heading. You may check pages for styles: %s"
 msgstr ""
-"Το χρονολόγιο &#8220;%s&#8221; παρουσιάσει τεκμήρια που αντιστοιχούν στο "
-"ακόλουθο ερώτημα:"
+"Η ρύθμιση \"heading\" αφαιρέθηκε από τα μπλοκ. Ένα νέο μπλοκ \"Heading\" "
+"(μονάδα BlockPlus) ή \"Html\" προστέθηκε πριν από όλα τα μπλοκ που είχαν "
+"συμπληρωμένη επικεφαλίδα. Μπορείτε να ελέγξετε τα στυλ των σελίδων: %s"
 
-#: views/admin/timelines/show.php:9
+#: data/scripts/upgrade.php:226
+msgid "timeline-simile-online"
+msgstr "timeline-simile-online"
+
+#: data/scripts/upgrade.php:227
+msgid "timeline-knightlab"
+msgstr "timeline-knightlab"
+
+#: data/scripts/upgrade.php:247
+msgid ""
+"It is now possible to add groups, eras and extra-markers, for example "
+"historical events, in timelines."
+msgstr ""
+"Είναι πλέον δυνατή η προσθήκη ομάδων, εποχών και επιπλέον σημαδιών, για "
+"παράδειγμα ιστορικών γεγονότων, στα χρονολόγια."
+
+#: data/scripts/upgrade.php:252
+msgid ""
+"The timeline for Knightlab has been updated to avoid a js transformation. "
+"Check if you used the output of the api directly."
+msgstr ""
+"Το χρονολόγιο για το Knightlab ενημερώθηκε ώστε να αποφεύγεται ο "
+"μετασχηματισμός js. Ελέγξτε αν χρησιμοποιούσατε απευθείας την έξοδο του api."
+
+#: data/scripts/upgrade.php:313
 #, php-format
-msgid "Neatline Time | %s"
-msgstr "Χρονολόγια | %s"
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it. Matching templates: %s"
+msgstr ""
+"Η παρωχημένη διαδρομή \"timeline-block\" (για το url \"/timeline/:block-id/"
+"events.json\") αντικαταστάθηκε από τη \"api/timeline\". Ελέγξτε τα παλιά σας "
+"θέματα αν τη χρησιμοποιούσατε. Αντίστοιχα πρότυπα: %s"
 
-#: views/admin/timelines/show.php:23
-msgid "Items Query"
-msgstr "Ερώτημα"
+#: data/scripts/upgrade.php:321
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it."
+msgstr ""
+"Η παρωχημένη διαδρομή \"timeline-block\" (για το url \"/timeline/:block-id/"
+"events.json\") αντικαταστάθηκε από τη \"api/timeline\". Ελέγξτε τα παλιά σας "
+"θέματα αν τη χρησιμοποιούσατε."
 
-#: views/admin/timelines/show.php:35
-msgid "Edit Items Query"
-msgstr "Επεξεργασία ερωτήματος"
+#: data/scripts/upgrade.php:327
+msgid ""
+"It is now possible to add a timeline to an item set as a resource page block."
+msgstr ""
+"Είναι πλέον δυνατή η προσθήκη χρονολογίου σε λίστα αντικειμένων ως μπλοκ "
+"σελίδας πόρου."
 
-#: views/public/timelines/browse.php:7 views/public/timelines/browse.php:12
-msgid "Browse Timelines"
-msgstr "Περιήγηση Χρονολογίων"
+#: data/scripts/upgrade.php:334
+msgid ""
+"It is now possible to fill slides for timeline exhibit with a spreadsheet "
+"(csv, tsv) formatted according to {link}Knightslab{link_end}."
+msgstr ""
+"Είναι πλέον δυνατή η συμπλήρωση των διαφανειών της έκθεσης χρονολογίου με "
+"υπολογιστικό φύλλο (csv, tsv) μορφοποιημένο σύμφωνα με το {link}"
+"Knightslab{link_end}."
 
-#: views/public/timelines/browse.php:24
-msgid "You have no timelines."
-msgstr "Δεν έχετε χρονολόγια."
+#: data/scripts/upgrade.php:401
+msgid "The settings for exhibits were improved. You may check pages: {json}"
+msgstr ""
+"Οι ρυθμίσεις των εκθέσεων βελτιώθηκαν. Μπορείτε να ελέγξετε τις σελίδες: "
+"{json}"
 
-#: views/shared/exhibit_layouts/neatline-time/form.php:8
-msgid "Select a timeline"
-msgstr "Επιλέξτε ένα χρονολόγιο."
+#: data/scripts/upgrade.php:409
+msgid ""
+"It is now possible to fill a resource, asset or external url as main content "
+"or background for timeline exhibit."
+msgstr ""
+"Είναι πλέον δυνατός ο ορισμός πόρου, αποκτήματος ή εξωτερικού url ως κύριου "
+"περιεχομένου ή φόντου για την έκθεση χρονολογίου."
+
+#: data/scripts/upgrade.php:414
+msgid ""
+"Furthermore, the file can be a native standard spreadsheet file (ods, "
+"OpenDocument Spreadsheet), avoiding issues with encoding and end of lines "
+"and allowing cells with multilines."
+msgstr ""
+"Επιπλέον, το αρχείο μπορεί να είναι εγγενές τυπικό υπολογιστικό φύλλο (ods, "
+"OpenDocument Spreadsheet), αποφεύγοντας προβλήματα κωδικοποίησης και τέλους "
+"γραμμής και επιτρέποντας κελιά με πολλές γραμμές."
+
+#: data/scripts/upgrade.php:421
+msgid ""
+"It is now possible to define a configuration for resource block in main "
+"settings."
+msgstr ""
+"Είναι πλέον δυνατός ο ορισμός διαμόρφωσης για το μπλοκ πόρου στις κύριες "
+"ρυθμίσεις."
+
+#: data/scripts/upgrade.php:428
+msgid ""
+"It is now possible to use value annotations as date source for timeline and "
+"timeline exhibit blocks."
+msgstr ""
+"Είναι πλέον δυνατή η χρήση σχολίων τιμών ως πηγής ημερομηνίας για τα μπλοκ "
+"χρονολογίου και έκθεσης χρονολογίου."
+
+#: data/scripts/upgrade.php:433
+msgid ""
+"The module {link}DataTypeEdtf{link_end} (Extended Date/Time Format) is now "
+"fully supported: dates, intervals, seasons, centuries (17XX), and decades "
+"(192X) are rendered natively without spurious times."
+msgstr ""
+"Η μονάδα {link}DataTypeEdtf{link_end} (Extended Date/Time Format) "
+"υποστηρίζεται πλέον πλήρως: οι ημερομηνίες, τα διαστήματα, οι εποχές του "
+"έτους, οι αιώνες (17XX) και οι δεκαετίες (192X) αποδίδονται εγγενώς χωρίς "
+"περιττές ώρες."
+
+#: data/scripts/upgrade.php:445
+msgid ""
+"The values of the timelines are now displayed in the language of the site "
+"when the site setting \"Filter values based on site locale\" is set."
+msgstr ""
+"Οι τιμές των χρονολογίων εμφανίζονται πλέον στη γλώσσα του ιστοτόπου όταν "
+"είναι ενεργή η ρύθμιση ιστοτόπου \"Φιλτράρισμα τιμών με βάση την "
+"τοπικοποίηση της τοποθεσίας\"."
+
+#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+msgid "Timeline (for resource blocks)"
+msgstr "Χρονολόγιο (για μπλοκ πόρων)"
+
+#: src/Form/SettingsFieldset.php:32
+msgid "Library"
+msgstr "Βιβλιοθήκη"
+
+#: src/Form/SettingsFieldset.php:34
+msgid "Knightlab TimelineJS"
+msgstr "Knightlab TimelineJS"
+
+#: src/Form/SettingsFieldset.php:35
+msgid "Simile Timeline"
+msgstr "Χρονολόγιο Simile"
+
+#: src/Form/SettingsFieldset.php:48 src/Form/TimelineFieldset.php:37
+msgid "Item title"
+msgstr "Τίτλος αντικειμένου"
+
+#: src/Form/SettingsFieldset.php:52 src/Form/SettingsFieldset.php:71
+#: src/Form/TimelineFieldset.php:41 src/Form/TimelineFieldset.php:59
+msgid "Automatic"
+msgstr "Αυτόματο"
+
+#: src/Form/SettingsFieldset.php:59 src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:94 src/Form/SettingsFieldset.php:111
+#: src/Form/SettingsFieldset.php:127 src/Form/SettingsFieldset.php:144
+#: src/Form/SettingsFieldset.php:207 src/Form/TimelineExhibitFieldset.php:34
+#: src/Form/TimelineExhibitFieldset.php:51
+#: src/Form/TimelineExhibitFieldset.php:66
+#: src/Form/TimelineExhibitFieldset.php:83
+#: src/Form/TimelineExhibitFieldset.php:98 src/Form/TimelineFieldset.php:48
+#: src/Form/TimelineFieldset.php:66 src/Form/TimelineFieldset.php:81
+#: src/Form/TimelineFieldset.php:97 src/Form/TimelineFieldset.php:112
+#: src/Form/TimelineFieldset.php:128 src/Form/TimelineFieldset.php:188
+msgid "Select a property…"
+msgstr "Επιλέξτε παράμετρο…"
+
+#: src/Form/SettingsFieldset.php:67 src/Form/TimelineFieldset.php:55
+msgid "Item description"
+msgstr "Περιγραφή αντικειμένου"
+
+#: src/Form/SettingsFieldset.php:86 src/Form/TimelineFieldset.php:73
+msgid "Item date"
+msgstr "Ημερομηνία αντικειμένου"
+
+#: src/Form/SettingsFieldset.php:102 src/Form/TimelineFieldset.php:88
+msgid "Item date: value annotation property"
+msgstr "Ημερομηνία αντικειμένου: παράμετρος σχολίου τιμής"
+
+#: src/Form/SettingsFieldset.php:103 src/Form/TimelineFieldset.php:89
+msgid ""
+"If set, the date will be extracted from the value annotation of the item "
+"date property above."
+msgstr ""
+"Αν οριστεί, η ημερομηνία θα εξαχθεί από το σχόλιο τιμής της παραπάνω "
+"παραμέτρου ημερομηνίας αντικειμένου."
+
+#: src/Form/SettingsFieldset.php:119 src/Form/TimelineFieldset.php:104
+msgid "Item end date"
+msgstr "Ημερομηνία λήξης αντικειμένου"
+
+#: src/Form/SettingsFieldset.php:120 src/Form/TimelineFieldset.php:105
+msgid "If set, the process will use the other date as a start date."
+msgstr ""
+"Αν οριστεί, η διαδικασία θα χρησιμοποιήσει την άλλη ημερομηνία ως ημερομηνία "
+"έναρξης."
+
+#: src/Form/SettingsFieldset.php:135 src/Form/TimelineFieldset.php:119
+msgid "Item end date: value annotation property"
+msgstr "Ημερομηνία λήξης αντικειμένου: παράμετρος σχολίου τιμής"
+
+#: src/Form/SettingsFieldset.php:136 src/Form/TimelineFieldset.php:120
+msgid ""
+"If set, the end date will be extracted from the value annotation of the item "
+"end date property above."
+msgstr ""
+"Αν οριστεί, η ημερομηνία λήξης θα εξαχθεί από το σχόλιο τιμής της παραπάνω "
+"παραμέτρου ημερομηνίας λήξης αντικειμένου."
+
+#: src/Form/SettingsFieldset.php:152 src/Form/TimelineExhibitFieldset.php:106
+#: src/Form/TimelineFieldset.php:135
+msgid "Metadata to append for custom timeline"
+msgstr "Μεταδεδομένα για προσθήκη σε προσαρμοσμένο χρονολόγιο"
+
+#: src/Form/SettingsFieldset.php:157 src/Form/SettingsFieldset.php:180
+#: src/Form/TimelineExhibitFieldset.php:111
+#: src/Form/TimelineExhibitFieldset.php:133 src/Form/TimelineFieldset.php:140
+#: src/Form/TimelineFieldset.php:162
+msgid "Resource class label"
+msgstr "Ετικέτα κατηγορίας πόρου"
+
+#: src/Form/SettingsFieldset.php:167 src/Form/SettingsFieldset.php:190
+#: src/Form/TimelineExhibitFieldset.php:121
+#: src/Form/TimelineExhibitFieldset.php:143 src/Form/TimelineFieldset.php:150
+#: src/Form/TimelineFieldset.php:172
+msgid "Select a metadata…"
+msgstr "Επιλέξτε μεταδεδομένο…"
+
+#: src/Form/SettingsFieldset.php:175 src/Form/TimelineExhibitFieldset.php:128
+#: src/Form/TimelineFieldset.php:157
+msgid "Metadata to use as group"
+msgstr "Μεταδεδομένο για χρήση ως ομάδα"
+
+#: src/Form/SettingsFieldset.php:198 src/Form/TimelineFieldset.php:179
+msgid "Group: value annotation property"
+msgstr "Ομάδα: παράμετρος σχολίου τιμής"
+
+#: src/Form/SettingsFieldset.php:199 src/Form/TimelineFieldset.php:180
+msgid ""
+"If set, the group will be extracted from the value annotation of the group "
+"property above."
+msgstr ""
+"Αν οριστεί, η ομάδα θα εξαχθεί από το σχόλιο τιμής της παραπάνω παραμέτρου "
+"ομάδας."
+
+#: src/Form/SettingsFieldset.php:215 src/Form/TimelineExhibitFieldset.php:150
+#: src/Form/TimelineFieldset.php:195
+msgid "Default group"
+msgstr "Προεπιλεγμένη ομάδα"
+
+#: src/Form/SettingsFieldset.php:227 src/Form/TimelineFieldset.php:207
+msgid "Render year"
+msgstr "Απόδοση έτους"
+
+#: src/Form/SettingsFieldset.php:228 src/Form/TimelineFieldset.php:208
+msgid ""
+"When a date is a single year, like \"1066\", the value should be interpreted "
+"to be displayed on the timeline."
+msgstr ""
+"Όταν μια ημερομηνία είναι μόνο έτος, όπως \"1066\", η τιμή πρέπει να "
+"ερμηνευτεί για να εμφανιστεί στο χρονολόγιο."
+
+#: src/Form/SettingsFieldset.php:230 src/Form/TimelineFieldset.php:210
+msgid "Pick first January"
+msgstr "Επιλογή 1ης Ιανουαρίου"
+
+#: src/Form/SettingsFieldset.php:231 src/Form/TimelineFieldset.php:211
+msgid "Pick first July"
+msgstr "Επιλογή 1ης Ιουλίου"
+
+#: src/Form/SettingsFieldset.php:232 src/Form/TimelineFieldset.php:212
+msgid "Mark entire year"
+msgstr "Επισήμανση ολόκληρου του έτους"
+
+#: src/Form/SettingsFieldset.php:233 src/Form/TimelineFieldset.php:213
+msgid "Skip the resource"
+msgstr "Παράλειψη του πόρου"
+
+#: src/Form/SettingsFieldset.php:245 src/Form/TimelineFieldset.php:224
+msgid "Center date"
+msgstr "Κεντρική ημερομηνία"
+
+#: src/Form/SettingsFieldset.php:246 src/Form/TimelineFieldset.php:225
+msgid ""
+"Set the default center date for the timeline. The format should be \"YYYY-MM-"
+"DD\". An empty value means \"now\", \"0000-00-00\" the earliest date, and "
+"\"9999-99-99\" the latest date."
+msgstr ""
+"Ορίστε την προεπιλεγμένη κεντρική ημερομηνία του χρονολογίου. Η μορφή πρέπει "
+"να είναι \"YYYY-MM-DD\". Μια κενή τιμή σημαίνει \"τώρα\", \"0000-00-00\" την "
+"παλαιότερη ημερομηνία και \"9999-99-99\" την πιο πρόσφατη."
+
+#: src/Form/SettingsFieldset.php:260 src/Form/TimelineExhibitFieldset.php:176
+#: src/Form/TimelineFieldset.php:238
+msgid "Eras/Periods"
+msgstr "Εποχές/Περίοδοι"
+
+#: src/Form/SettingsFieldset.php:261 src/Form/TimelineExhibitFieldset.php:177
+#: src/Form/TimelineFieldset.php:239
+msgid ""
+"Write one era by line like \"Summer 2024 = 2024-06-20/2024-09-21\". Year can "
+"be set alone. Require Knightlab."
+msgstr ""
+"Γράψτε μία εποχή ανά γραμμή, π.χ. \"Καλοκαίρι 2024 = "
+"2024-06-20/2024-09-21\". Το έτος μπορεί να οριστεί μόνο του. Απαιτεί "
+"Knightlab."
+
+#: src/Form/SettingsFieldset.php:275 src/Form/TimelineExhibitFieldset.php:190
+#: src/Form/TimelineFieldset.php:252
+msgid "Markers for well-known or extra events"
+msgstr "Σημάδια για γνωστά ή επιπλέον γεγονότα"
+
+#: src/Form/SettingsFieldset.php:276 src/Form/TimelineExhibitFieldset.php:191
+#: src/Form/TimelineFieldset.php:253
+msgid ""
+"Write one markers by line like \"Night of the 4th August = 1789-08-04 = "
+"Abolition of feudalism in France\". Year can be set alone. Require Knightlab."
+msgstr ""
+"Γράψτε ένα σημάδι ανά γραμμή, π.χ. \"Νύχτα της 4ης Αυγούστου = 1789-08-04 = "
+"Κατάργηση της φεουδαρχίας στη Γαλλία\". Το έτος μπορεί να οριστεί μόνο του. "
+"Απαιτεί Knightlab."
+
+#: src/Form/SettingsFieldset.php:295 src/Form/TimelineFieldset.php:271
+msgid "Thumbnail to use"
+msgstr "Μικρογραφία προς χρήση"
+
+#: src/Form/SettingsFieldset.php:297 src/Form/TimelineFieldset.php:273
+msgid "Square"
+msgstr "Τετράγωνη"
+
+#: src/Form/SettingsFieldset.php:299 src/Form/TimelineFieldset.php:275
+msgid "Large"
+msgstr "Μεγάλη"
+
+#: src/Form/SettingsFieldset.php:300 src/Form/TimelineFieldset.php:276
+msgid "Original (not recommended)"
+msgstr "Αυθεντική (δεν συνιστάται)"
+
+#: src/Form/SettingsFieldset.php:313 src/Form/TimelineFieldset.php:288
+msgid "Use the specific thumbnail of the resource if any"
+msgstr "Χρήση της ειδικής μικρογραφίας του πόρου, αν υπάρχει"
+
+#: src/Form/SettingsFieldset.php:325 src/Form/TimelineFieldset.php:299
+msgid "Timeline viewer params"
+msgstr "Ρυθμίσεις προβολέα χρονολογίου"
+
+#: src/Form/SettingsFieldset.php:326 src/Form/TimelineExhibitFieldset.php:210
+#: src/Form/TimelineFieldset.php:300
+msgid ""
+"Set the default params of the viewer as json, or let empty for the included "
+"default."
+msgstr ""
+"Ορίστε τις προεπιλεγμένες ρυθμίσεις του προβολέα ως json ή αφήστε κενό για "
+"τις ενσωματωμένες προεπιλογές."
+
+#: src/Form/SettingsFieldset.php:339 src/Form/TimelineExhibitFieldset.php:223
+#: src/Form/TimelineFieldset.php:312
+msgid "Open links in current browse tab"
+msgstr "Άνοιγμα συνδέσμων στην τρέχουσα καρτέλα"
+
+#: src/Form/TimelineExhibitFieldset.php:26
+msgid "Start date property"
+msgstr "Παράμετρος ημερομηνίας έναρξης"
+
+#: src/Form/TimelineExhibitFieldset.php:27
+msgid "Date to use from the attachement when no date is set."
+msgstr ""
+"Ημερομηνία από το συνημμένο προς χρήση όταν δεν έχει οριστεί ημερομηνία."
+
+#: src/Form/TimelineExhibitFieldset.php:42
+msgid "Start date: value annotation property"
+msgstr "Ημερομηνία έναρξης: παράμετρος σχολίου τιμής"
+
+#: src/Form/TimelineExhibitFieldset.php:43
+msgid ""
+"If set, the start date will be extracted from the value annotation of the "
+"start date property above."
+msgstr ""
+"Αν οριστεί, η ημερομηνία έναρξης θα εξαχθεί από το σχόλιο τιμής της παραπάνω "
+"παραμέτρου ημερομηνίας έναρξης."
+
+#: src/Form/TimelineExhibitFieldset.php:58
+msgid "End date property"
+msgstr "Παράμετρος ημερομηνίας λήξης"
+
+#: src/Form/TimelineExhibitFieldset.php:59
+msgid "End date to use from the attachement when no end date is set."
+msgstr ""
+"Ημερομηνία λήξης από το συνημμένο προς χρήση όταν δεν έχει οριστεί "
+"ημερομηνία λήξης."
+
+#: src/Form/TimelineExhibitFieldset.php:74
+msgid "End date: value annotation property"
+msgstr "Ημερομηνία λήξης: παράμετρος σχολίου τιμής"
+
+#: src/Form/TimelineExhibitFieldset.php:75
+msgid ""
+"If set, the end date will be extracted from the value annotation of the end "
+"date property above."
+msgstr ""
+"Αν οριστεί, η ημερομηνία λήξης θα εξαχθεί από το σχόλιο τιμής της παραπάνω "
+"παραμέτρου ημερομηνίας λήξης."
+
+#: src/Form/TimelineExhibitFieldset.php:90
+msgid "Credit property"
+msgstr "Παράμετρος πίστωσης"
+
+#: src/Form/TimelineExhibitFieldset.php:91
+msgid ""
+"Credit to use from the attachement when no credit is set (generally creator "
+"or rights)."
+msgstr ""
+"Πίστωση από το συνημμένο προς χρήση όταν δεν έχει οριστεί πίστωση (συνήθως "
+"δημιουργός ή δικαιώματα)."
+
+#: src/Form/TimelineExhibitFieldset.php:161
+msgid "Scale"
+msgstr "Κλίμακα"
+
+#: src/Form/TimelineExhibitFieldset.php:163
+msgid "Human"
+msgstr "Ανθρώπινη"
+
+#: src/Form/TimelineExhibitFieldset.php:164
+msgid "Cosmological"
+msgstr "Κοσμολογική"
+
+#: src/Form/TimelineExhibitFieldset.php:237
+msgid ""
+"Spreadsheet filename or url (csv or tsv) to fill following exhibit slides "
+"automatically"
+msgstr ""
+"Όνομα αρχείου ή url υπολογιστικού φύλλου (csv ή tsv) για την αυτόματη "
+"συμπλήρωση των παρακάτω διαφανειών της έκθεσης"
+
+#: src/Form/TimelineExhibitFieldset.php:238
+msgid ""
+"Spreadsheet filename or url (ods, csv or tsv) to fill following exhibit "
+"slides automatically"
+msgstr ""
+"Όνομα αρχείου ή url υπολογιστικού φύλλου (ods, csv ή tsv) για την αυτόματη "
+"συμπλήρωση των παρακάτω διαφανειών της έκθεσης"
+
+#: src/Form/TimelineExhibitFieldset.php:239
+msgid ""
+"The file may be uploaded via the module Easy Admin or an url.\n"
+"The column \"Media\" may be a numeric item or media id,  asset/xxx, any url "
+"to a media, or a item identifier (Dublin Core).\n"
+"When Media is a resource, other columns will be filled when empty (title, "
+"description, dates).\n"
+"Warning: when a valid file is uploaded, all existing slides will be "
+"replaced. The page should be saved to regenerate slides."
+msgstr ""
+"Το αρχείο μπορεί να μεταφορτωθεί μέσω της μονάδας Easy Admin ή μέσω url.\n"
+"Η στήλη \"Media\" μπορεί να είναι αριθμητικό id αντικειμένου ή πολυμέσου, "
+"asset/xxx, οποιοδήποτε url προς πολυμέσο ή αναγνωριστικό αντικειμένου "
+"(Dublin Core).\n"
+"Όταν το Media είναι πόρος, οι άλλες στήλες συμπληρώνονται όταν είναι κενές "
+"(τίτλος, περιγραφή, ημερομηνίες).\n"
+"Προσοχή: όταν μεταφορτώνεται έγκυρο αρχείο, όλες οι υπάρχουσες διαφάνειες "
+"αντικαθίστανται. Η σελίδα πρέπει να αποθηκευτεί για να αναδημιουργηθούν οι "
+"διαφάνειες."
+
+#: src/Form/TimelineExhibitFieldset.php:258
+msgid "Slides"
+msgstr "Διαφάνειες"
+
+#: src/Form/TimelineExhibitFieldset.php:284
+msgid "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+msgstr "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+
+#: src/Form/TimelineExhibitFieldset.php:315
+msgid "Main content: Resource"
+msgstr "Κύριο περιεχόμενο: Πόρος"
+
+#: src/Form/TimelineExhibitFieldset.php:328
+msgid "Main content: Or asset"
+msgstr "Κύριο περιεχόμενο: Ή απόκτημα"
+
+#: src/Form/TimelineExhibitFieldset.php:338
+msgid "Main content: Or external media"
+msgstr "Κύριο περιεχόμενο: Ή εξωτερικό πολυμέσο"
+
+#: src/Form/TimelineExhibitFieldset.php:353
+msgid "Era"
+msgstr "Εποχή"
+
+#: src/Form/TimelineExhibitFieldset.php:366
+msgid "Start date"
+msgstr "Ημερομηνία έναρξης"
+
+#: src/Form/TimelineExhibitFieldset.php:379
+msgid "Display date for start"
+msgstr "Εμφανιζόμενη ημερομηνία έναρξης"
+
+#: src/Form/TimelineExhibitFieldset.php:389
+msgid "End date"
+msgstr "Ημερομηνία λήξης"
+
+#: src/Form/TimelineExhibitFieldset.php:402
+msgid "Display date for end"
+msgstr "Εμφανιζόμενη ημερομηνία λήξης"
+
+#: src/Form/TimelineExhibitFieldset.php:412
+msgid "Display main date"
+msgstr "Εμφανιζόμενη κύρια ημερομηνία"
+
+#: src/Form/TimelineExhibitFieldset.php:422
+msgid "Headline"
+msgstr "Κύριος τίτλος"
+
+#: src/Form/TimelineExhibitFieldset.php:454
+msgid "Credit"
+msgstr "Πίστωση"
+
+#: src/Form/TimelineExhibitFieldset.php:466
+msgid "Background: Resource"
+msgstr "Παρασκήνιο: Πόρος"
+
+#: src/Form/TimelineExhibitFieldset.php:479
+msgid "Background: Or asset"
+msgstr "Παρασκήνιο: Ή απόκτημα"
+
+#: src/Form/TimelineExhibitFieldset.php:489
+msgid "Background: Or external file"
+msgstr "Παρασκήνιο: Ή εξωτερικό αρχείο"
+
+#: src/Form/TimelineExhibitFieldset.php:501
+msgid "Background: Or color"
+msgstr "Παρασκήνιο: Ή χρώμα"
+
+#: src/Form/TimelineExhibitFieldset.php:502
+msgid "A css color as hexadecimal or keyword."
+msgstr "Χρώμα css σε δεκαεξαδική μορφή ή λέξη-κλειδί."
+
+#: src/Form/TimelineExhibitFieldset.php:524
+msgid "Add another slide"
+msgstr "Προσθήκη άλλης διαφάνειας"
+
+#: src/Form/TimelineExhibitFieldset.php:535
+msgid "Remove this slide"
+msgstr "Αφαίρεση αυτής της διαφάνειας"
+
+#: src/Form/TimelineFieldset.php:22
+msgid "Search pool query"
+msgstr "Ερώτημα δεξαμενής αναζήτησης"
+
+#: src/Form/TimelineFieldset.php:23
+msgid ""
+"Restrict timeline to a particular subset of resources, for example a site."
+msgstr ""
+"Περιορισμός του χρονολογίου σε συγκεκριμένο υποσύνολο πόρων, για παράδειγμα "
+"έναν ιστότοπο."
+
+#: src/Controller/ApiController.php:91
+msgid "A well-formed url or a query is needed to get a timeline."
+msgstr "Απαιτείται έγκυρο url ή ερώτημα για τη λήψη χρονολογίου."
+
+#: src/Controller/ApiController.php:101
+msgid "Block or resource not found"
+msgstr "Το μπλοκ ή ο πόρος δεν βρέθηκε"
+
+#: src/Controller/ApiController.php:125
+#, php-format
+msgid "Id %d is not a timeline."
+msgstr "Το id %d δεν είναι χρονολόγιο."
+
+#: src/Site/ResourcePageBlockLayout/Timeline.php:16
+#: src/Site/BlockLayout/Timeline.php:41
+msgid "Timeline"
+msgstr "Χρονολόγιο"
+
+#: src/Site/ResourcePageBlockLayout/TimelineKnightlab.php:16
+msgid "Timeline (Knightlab)"
+msgstr "Χρονολόγιο (Knightlab)"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:93
+msgid "Timeline Exhibit"
+msgstr "Έκθεση χρονολογίου"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:522
+msgid "A spreadsheet file path was set, but the Easy Admin is not enabled."
+msgstr ""
+"Ορίστηκε διαδρομή αρχείου υπολογιστικού φύλλου, αλλά η μονάδα Easy Admin δεν "
+"είναι ενεργοποιημένη."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:524
+msgid ""
+"The spreadsheet file path cannot contains a double \".\" in its path for "
+"security."
+msgstr ""
+"Η διαδρομή του αρχείου υπολογιστικού φύλλου δεν μπορεί να περιέχει διπλό \"."
+"\" για λόγους ασφαλείας."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:526
+msgid "The spreadsheet file path contains forbidden characters."
+msgstr ""
+"Η διαδρομή του αρχείου υπολογιστικού φύλλου περιέχει μη επιτρεπτούς "
+"χαρακτήρες."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:530
+msgid "The spreadsheet file is not readable."
+msgstr "Το αρχείο υπολογιστικού φύλλου δεν είναι αναγνώσιμο."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:532
+msgid "The spreadsheet file is empty."
+msgstr "Το αρχείο υπολογιστικού φύλλου είναι κενό."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:587
+msgid ""
+"The exact list of 19 headers of a Knightlab spreadsheet should be used: "
+"check {list}."
+msgstr ""
+"Πρέπει να χρησιμοποιηθεί η ακριβής λίστα των 19 κεφαλίδων ενός υπολογιστικού "
+"φύλλου Knightlab: δείτε {list}."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:603
+msgid "Spreadsheet row #{index}: The cell content is invalid: {content}"
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Το περιεχόμενο του κελιού δεν "
+"είναι έγκυρο: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:616
+msgid "Spreadsheet row #{index}: The Media \"{media}\" is an unknown resource."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Το πολυμέσο \"{media}\" είναι "
+"άγνωστος πόρος."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:627
+msgid "Spreadsheet row #{index}: The asset \"{asset}\" is unknown."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Το απόκτημα \"{asset}\" είναι "
+"άγνωστο."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:668
+msgid "Spreadsheet row #{index}: column Media is invalid: {content}"
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: η στήλη Media δεν είναι έγκυρη: "
+"{content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:685
+msgid "Spreadsheet row #{index}: The Type \"{type}\" is unmanaged."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Ο τύπος \"{type}\" δεν "
+"υποστηρίζεται."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:698
+msgid ""
+"Spreadsheet row #{index}: The start month \"{month}\" is set, but the year "
+"is empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Ο μήνας έναρξης \"{month}\" έχει "
+"οριστεί, αλλά το έτος είναι κενό."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:704
+msgid ""
+"Spreadsheet row #{index}: The start day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Η ημέρα έναρξης \"{day}\" έχει "
+"οριστεί, αλλά ο μήνας είναι κενός."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:710
+msgid ""
+"Spreadsheet row #{index}: The start time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Η ώρα έναρξης \"{time}\" έχει "
+"οριστεί, αλλά η ημέρα είναι κενή."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:729
+msgid ""
+"Spreadsheet row #{index}: The end month \"{month}\" is set, but the year is "
+"empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Ο μήνας λήξης \"{month}\" έχει "
+"οριστεί, αλλά το έτος είναι κενό."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:735
+msgid ""
+"Spreadsheet row #{index}: The end day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Η ημέρα λήξης \"{day}\" έχει "
+"οριστεί, αλλά ο μήνας είναι κενός."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:741
+msgid ""
+"Spreadsheet row #{index}: The end time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Η ώρα λήξης \"{time}\" έχει "
+"οριστεί, αλλά η ημέρα είναι κενή."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:761
+msgid "Spreadsheet row #{index}: A start year is required, except for title."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Απαιτείται έτος έναρξης, εκτός από "
+"τον τίτλο."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:770
+msgid ""
+"Spreadsheet row #{index}: A slide with type \"Era\" should have a start and "
+"an end date."
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: Μια διαφάνεια τύπου \"Εποχή\" "
+"πρέπει να έχει ημερομηνία έναρξης και ημερομηνία λήξης."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:808
+msgid "Spreadsheet row #{index}: column Background is invalid: {content}"
+msgstr ""
+"Γραμμή του υπολογιστικού φύλλου #{index}: η στήλη Background δεν είναι "
+"έγκυρη: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:834
+msgid ""
+"The support of OpenDocument Spreadsheet requires php version 8.1 or greater."
+msgstr ""
+"Η υποστήριξη του OpenDocument Spreadsheet απαιτεί php έκδοση 8.1 ή νεότερη."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:940
+msgid "Some headers are duplicated."
+msgstr "Ορισμένες κεφαλίδες είναι διπλότυπες."
+
+#: src/Site/BlockLayout/Timeline.php:89
+msgid ""
+"The config of the Timeline viewer is not a valid json object. Nevertheless, "
+"the data are saved and it will be passed as it."
+msgstr ""
+"Οι ρυθμίσεις του προβολέα χρονολογίου δεν είναι έγκυρο αντικείμενο json. "
+"Ωστόσο, τα δεδομένα αποθηκεύονται και θα μεταβιβαστούν ως έχουν."
+
+#: config/module.config.php:30
+msgid "Simile (use internal assets)"
+msgstr "Simile (χρήση τοπικών αρχείων)"
+
+#: config/module.config.php:31
+msgid "Simile online (use online js/css)"
+msgstr "Simile διαδικτυακό (χρήση διαδικτυακών js/css)"
+
+#: config/module.config.php:32
+msgid "Knightlab"
+msgstr "Knightlab"
+
+#~ msgid ""
+#~ "<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
+#~ "          will remove all custom Timeline records."
+#~ msgstr ""
+#~ "<strong>Προειδοποιηση</strong>: Απεγκαθιστώντας το πρόσθετο Neatline "
+#~ "Time\n"
+#~ "          θα απομακρύνει όλες τις εγγραφές του Χρονολογίου."
+
+#~ msgid "Neatline Time"
+#~ msgstr "Χρονολόγια"
+
+#~ msgid "Embed a NeatlineTime timeline."
+#~ msgstr "Ενσωματώστε ένα Χρονολόγιο."
+
+#~ msgid "Item Date"
+#~ msgstr "Ημερομηνία τεκμηρίου"
+
+#~ msgid ""
+#~ "The date field to use to retrieve and display items on a timeline. "
+#~ "Default is DC:Date."
+#~ msgstr ""
+#~ "Το πεδίο της ημερομηνίας που χρησιμοποιείται για να ανακτά και να "
+#~ "παρουσιάζει τεκμήρια σε ένα χρονολόγιο. Προεπιλεγμένο είναι το πεδίο "
+#~ "DC:Date."
+
+#~ msgid "Item Title"
+#~ msgstr "Τίτλος Τεκμηρίου"
+
+#~ msgid ""
+#~ "The title field to use when displaying an item on a timeline. Default is "
+#~ "DC:Title"
+#~ msgstr ""
+#~ "Το πεδίο τίτλου που χρησιμοποιείται για να εμφανίζεται σε ένα τεκμήριο "
+#~ "ενόςχρονολογίου. Προεπιλεγμένο πεδίο είναι το DC:Title. "
+
+#~ msgid "Item Description"
+#~ msgstr "Περιγραφή τεκμηρίου"
+
+#~ msgid ""
+#~ "The description field to use when displaying an item on a timeline. "
+#~ "Default is DC:Description"
+#~ msgstr ""
+#~ "Το πεδίο περιγραφής που χρησιμοποιείται για να εμφανίζεται σε ένα "
+#~ "τεκμήριο ενός χρονολογίου. Προεπιλεγμένο πεδίο είναι το DC:Description."
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully added!"
+#~ msgstr "Το χρονολόγιο \"%s\" προστέθηκε επιτυχώς!"
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully changed!"
+#~ msgstr "Το χρονολόγιο \"%s\" άλλαξε επιτυχώς!"
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully deleted!"
+#~ msgstr "Το χρονολόγιο \"%s\" διεγράφη επιτυχώς!"
+
+#, php-format
+#~ msgid ""
+#~ "This will delete the timeline \"%s\" and its associated metadata. This "
+#~ "will not delete any items associated with this timeline."
+#~ msgstr ""
+#~ "Αυτή η πράξη θα διαγράψει το χρονολόγιο \"%s\" και τα μεταδεδομένα του. "
+#~ "Αυτή η ενέργεια δεν θα διαγράψει κάποιο από τα τεκμήρια που συνδέονται με "
+#~ "το χρονολόγιο αυτό."
+
+#~ msgid "A title for your timeline."
+#~ msgstr "Ένας τίτλος για το χρονολόγιο."
+
+#~ msgid "A description for your timeline."
+#~ msgstr "Μια περιγραφή για το χρονολογιό."
+
+#~ msgid "Status"
+#~ msgstr "Κατάσταση δημοσίευσης"
+
+#~ msgid "Whether the timeline is public or not."
+#~ msgstr "Εάν αυτό το χρονολόγιο είναι δημόσιο ή όχι."
+
+#~ msgid "Whether the timeline is featured or not."
+#~ msgstr "Εάν το χρονολόγιο θα είναι προτεινόμενο ή όχι."
+
+#~ msgid "Save Timeline"
+#~ msgstr "Αποθηκεύστε"
+
+#~ msgid "Neatline Time | Add a Timeline"
+#~ msgstr "Χρονολόγια | Προσθέστε ένα Χρονολόγιο"
+
+#~ msgid "Neatline Time | Browse Timelines"
+#~ msgstr "Χρονολόγια | Περιηγηθείτε σε Χρονολόγια"
+
+#~ msgid "Add a Timeline"
+#~ msgstr "Προσθέστε ενα Χρονολόγιο."
+
+#~ msgid "Edit Metadata"
+#~ msgstr "Επεξεργαστείτε τα μεταδεδομένα"
+
+#~ msgid "Edit Item Query"
+#~ msgstr "Επεξεργαστείτε το ερώτημα."
+
+#~ msgid "There are no timelines."
+#~ msgstr "Δεν υπάρχουν χρονολόγια"
+
+#, php-format
+#~ msgid "Neatline Time | Edit \"%s\" Metadata"
+#~ msgstr "Χρονολόγιο | Επεξεργαστείτε τα μεταδεδομένα του \"%s\""
+
+#, php-format
+#~ msgid "Neatline Time | Edit \"%s\" Items Query"
+#~ msgstr "Χρονολόγιο | Επεξεργαστείτε το ερώτημα για το \"%s\""
+
+#, php-format
+#~ msgid ""
+#~ "The &#8220;%s&#8221; timeline displays items that match the following "
+#~ "query:"
+#~ msgstr ""
+#~ "Το χρονολόγιο &#8220;%s&#8221; παρουσιάσει τεκμήρια που αντιστοιχούν στο "
+#~ "ακόλουθο ερώτημα:"
+
+#, php-format
+#~ msgid "Neatline Time | %s"
+#~ msgstr "Χρονολόγια | %s"
+
+#~ msgid "Items Query"
+#~ msgstr "Ερώτημα"
+
+#~ msgid "Edit Items Query"
+#~ msgstr "Επεξεργασία ερωτήματος"
+
+#~ msgid "Browse Timelines"
+#~ msgstr "Περιήγηση Χρονολογίων"
+
+#~ msgid "You have no timelines."
+#~ msgstr "Δεν έχετε χρονολόγια."
+
+#~ msgid "Select a timeline"
+#~ msgstr "Επιλέξτε ένα χρονολόγιο."

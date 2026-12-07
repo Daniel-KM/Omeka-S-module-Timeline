@@ -1,174 +1,969 @@
 # Translation for the Neatline Time plugin for Omeka.
-# 
+#
 # Translators:
 # gbp2q <gbp2q@virginia.edu>, 2012
 # Jeremy Boggs <jeremy@clioweb.org>, 2012
 msgid ""
 msgstr ""
 "Project-Id-Version: Neatline\n"
-"Report-Msgid-Bugs-To: http://github.com/scholarslab/\n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: 2012-08-20 17:21+0000\n"
 "Last-Translator: gbp2q <gbp2q@virginia.edu>\n"
-"Language-Team: Spanish (http://www.transifex.com/projects/p/neatline/language/es/)\n"
+"Language-Team: Spanish (http://www.transifex.com/projects/p/neatline/"
+"language/es/)\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: NeatlineTimePlugin.php:207
+#: data/scripts/upgrade.php:42 Module.php:62
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "El módulo %1$s debe actualizarse a la versión %2$s o posterior."
+
+#: data/scripts/upgrade.php:46 data/scripts/upgrade.php:61
+#: data/scripts/upgrade.php:318
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Falta un requisito. No se puede actualizar."
+
+#: data/scripts/upgrade.php:53 Module.php:54
+#, php-format
+msgid "The module %1$s requires PHP %2$s or later."
+msgstr "El módulo %1$s requiere PHP %2$s o posterior."
+
+#: src/Controller/ApiController.php:269
+msgid "Method Not Allowed"
+msgstr "Método no permitido"
+
+#: src/Mvc/Controller/Plugin/AbstractTimelineData.php:262
+#: src/Mvc/Controller/Plugin/TimelineExhibitData.php:263
+msgid "Events"
+msgstr "Eventos"
+
+#: view/common/block-layout/admin/timeline-form.phtml:19
 msgid ""
-"<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
-"          will remove all custom Timeline records."
-msgstr "<strong>Advertencia</strong>:Desinstalando el programa adicional Neatline Time. Se eliminará todos los archivos a medida de Timeline. "
+"Items can be selected in the whole base or in a limited list via the query "
+"below."
+msgstr ""
+"Las fichas pueden seleccionarse en toda la base o en una lista limitada "
+"mediante la consulta siguiente."
 
-#: config_form.php:2
-msgid "Item Date"
-msgstr "Fecha del punto"
+#: view/common/block-layout/admin/timeline-form.phtml:20
+msgid "The default item pool is the current site one."
+msgstr "El conjunto de fichas por defecto es el del sitio actual."
 
-#: config_form.php:8
+#: view/common/block-layout/admin/timeline-form.phtml:21
+msgid "Items without a date are automatically filtered."
+msgstr "Las fichas sin fecha se filtran automáticamente."
+
+#: view/common/block-layout/admin/timeline-form.phtml:23
+#, php-format
+msgid "There are currently %s items in this timeline’s pool."
+msgstr "Actualmente hay %s fichas en esta línea de tiempo."
+
+#: view/common/block-layout/admin/timeline-form.phtml:27
 msgid ""
-"The date field to use to retrieve and display items on a timeline. Default "
-"is DC:Date."
-msgstr "Este campo de la fecha para usar, recuperar y exponer puntos en la secuencia. La opción por defecto es DC:Date."
+"There are more than 100 items, so the timeline won’t be usable and may "
+"display slowly or causes an overload. It is recommended to limit pool with "
+"the query below."
+msgstr ""
+"Hay más de 100 fichas, por lo que la línea de tiempo no será utilizable y "
+"puede mostrarse lentamente o provocar una sobrecarga. Se recomienda limitar "
+"las fichas con la consulta siguiente."
 
-#: config_form.php:14
-msgid "Item Title"
-msgstr "Título del punto."
-
-#: config_form.php:21
+#: view/common/block-layout/admin/timeline-form.phtml:31
 msgid ""
-"The title field to use when displaying an item on a timeline. Default is "
-"DC:Title"
-msgstr "El campo del título que se usa mientras se expone un punto en la secuencia. La opción por defecto es DC:Title"
+"Warning: Advanced features (eras, groups, etc.) are available only with the "
+"layout \"Knightlab\" that should be set in the config of the block if needed."
+msgstr ""
+"Atención: las funciones avanzadas (eras, grupos, etc.) solo están "
+"disponibles con la plantilla \"Knightlab\", que puede definirse en la "
+"configuración del bloque si es necesario."
 
-#: config_form.php:27
-msgid "Item Description"
-msgstr "Descripción del punto"
+#: view/common/block-layout/admin/timeline-form.phtml:33
+msgid "collapse"
+msgstr "plegar"
 
-#: config_form.php:33
-msgid ""
-"The description field to use when displaying an item on a timeline. Default "
-"is DC:Description"
-msgstr "El campo de descripción que se usa mientras se expone un punto en la secuencia. La opción por defecto es DC:Description"
+#: data/scripts/upgrade.php:127
+msgid "The json is now built dynamically from the url /api/timeline."
+msgstr "El json se construye ahora dinámicamente desde la url /api/timeline."
 
-#: controllers/TimelinesController.php:120
-#, php-format
-msgid "The timeline \"%s\" was successfully added!"
-msgstr "Se agregó la secuencia \"%s\"!"
-
-#: controllers/TimelinesController.php:128
-#, php-format
-msgid "The timeline \"%s\" was successfully changed!"
-msgstr "Se cambió la secuencia \"%s\"!"
-
-#: controllers/TimelinesController.php:136
-#, php-format
-msgid "The timeline \"%s\" was successfully deleted!"
-msgstr "Se borró la secuencia \"%s\"!"
-
-#: controllers/TimelinesController.php:144
-#, php-format
-msgid ""
-"This will delete the timeline \"%s\" and its associated metadata. This will "
-"not delete any items associated with this timeline."
-msgstr "Esto borrará la secuencia \"%s\" y sus metadatos asociados. No borrará ningún campo de datos asociado con esta secuencia. "
-
-#: forms/timeline.php:17
-msgid "A title for your timeline."
-msgstr "Un título para su secuencia. "
-
-#: forms/timeline.php:23
-msgid "A description for your timeline."
-msgstr "Una descripción para su secuencia. "
-
-#: forms/timeline.php:29
-msgid "Status"
-msgstr "Estatus"
-
-#: forms/timeline.php:30
-msgid "Whether the timeline is public or not."
-msgstr "Determina si esta secuencia es pública o no"
-
-#: forms/timeline.php:37
-msgid "Whether the timeline is featured or not."
-msgstr "Determina si esta secuencia se destaca o no"
-
-#: forms/timeline.php:43
-msgid "Save Timeline"
-msgstr "Guardar la secuencia"
-
-#: helpers/NeatlineTimeFunctions.php:292
-msgid "No"
-msgstr "No"
-
-#: helpers/NeatlineTimeFunctions.php:292
-msgid "Yes"
-msgstr "Sí"
-
-#: models/NeatlineTimeTimeline.php:93
-msgid "Cannot associate the timeline with a user who doesn't exist."
-msgstr "No se puede asociar la secuencia con un usuario que no existe."
-
-#: views/admin/timelines/add.php:8
-msgid "Neatline Time | Add a Timeline"
-msgstr "Neatline Time | Agregar una secuencia "
-
-#: views/admin/timelines/browse.php:7
-msgid "Neatline Time | Browse Timelines"
-msgstr "Neatline Time | Buscar Secuencias"
-
-#: views/admin/timelines/browse.php:11 views/admin/timelines/browse.php:57
-msgid "Add a Timeline"
-msgstr "Añadir una secuencia "
-
-#: views/admin/timelines/browse.php:21 views/admin/timelines/browse.php:34
-#: views/admin/timelines/show.php:15
-msgid "Edit Metadata"
-msgstr "Editar metadatos"
-
-#: views/admin/timelines/browse.php:22 views/admin/timelines/browse.php:41
-msgid "Edit Item Query"
-msgstr "Editar campo de consulta"
-
-#: views/admin/timelines/browse.php:57
-msgid "There are no timelines."
-msgstr "No hay ninguna secuencia "
-
-#: views/admin/timelines/edit.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Metadata"
-msgstr "Neatline Time | Editar Metadatos \"%s\""
-
-#: views/admin/timelines/query.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Items Query"
-msgstr "Neatline Time | Editar Metadatos \"%s\" Campo de Consulta"
-
-#: views/admin/timelines/query.php:20 views/admin/timelines/show.php:27
+#: data/scripts/upgrade.php:214
 #, php-format
 msgid ""
-"The &#8220;%s&#8221; timeline displays items that match the following query:"
-msgstr "La secuencia &#8220;%s&#8221; visualiza campos de datos que no corresponden con la siguiente consulta:"
+"The setting \"heading\" was removed from blocks. A new block \"Heading\" "
+"(module BlockPlus) or \"Html\" was prepended to all blocks that had a filled "
+"heading. You may check pages for styles: %s"
+msgstr ""
+"El parámetro \"heading\" se ha eliminado de los bloques. Se ha añadido un "
+"nuevo bloque \"Heading\" (módulo BlockPlus) o \"Html\" antes de todos los "
+"bloques que tenían un encabezado. Puede revisar los estilos de las páginas: "
+"%s"
 
-#: views/admin/timelines/show.php:8
+#: data/scripts/upgrade.php:226
+msgid "timeline-simile-online"
+msgstr "timeline-simile-online"
+
+#: data/scripts/upgrade.php:227
+msgid "timeline-knightlab"
+msgstr "timeline-knightlab"
+
+#: data/scripts/upgrade.php:247
+msgid ""
+"It is now possible to add groups, eras and extra-markers, for example "
+"historical events, in timelines."
+msgstr ""
+"Ahora es posible añadir grupos, eras y marcadores adicionales, por ejemplo "
+"acontecimientos históricos, en las líneas de tiempo."
+
+#: data/scripts/upgrade.php:252
+msgid ""
+"The timeline for Knightlab has been updated to avoid a js transformation. "
+"Check if you used the output of the api directly."
+msgstr ""
+"La línea de tiempo de Knightlab se ha actualizado para evitar una "
+"transformación js. Compruebe si utilizaba directamente la salida de la api."
+
+#: data/scripts/upgrade.php:313
 #, php-format
-msgid "Neatline Time | %s"
-msgstr "Neatline Time | %s"
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it. Matching templates: %s"
+msgstr ""
+"La ruta obsoleta \"timeline-block\" (para la url \"/timeline/:block-id/"
+"events.json\") se ha sustituido por \"api/timeline\". Compruebe sus temas "
+"antiguos si la utilizaba. Plantillas afectadas: %s"
 
-#: views/admin/timelines/show.php:16
-msgid "Edit Items Query"
-msgstr "Editar Campos de Consulta"
+#: data/scripts/upgrade.php:321
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it."
+msgstr ""
+"La ruta obsoleta \"timeline-block\" (para la url \"/timeline/:block-id/"
+"events.json\") se ha sustituido por \"api/timeline\". Compruebe sus temas "
+"antiguos si la utilizaba."
 
-#: views/admin/timelines/show.php:26
-msgid "Items Query"
-msgstr "Campos de Consulta"
+#: data/scripts/upgrade.php:327
+msgid ""
+"It is now possible to add a timeline to an item set as a resource page block."
+msgstr ""
+"Ahora es posible añadir una línea de tiempo a un conjunto de fichas como "
+"bloque de página de recurso."
 
-#: views/public/timelines/browse.php:7 views/public/timelines/browse.php:12
-msgid "Browse Timelines"
-msgstr "Buscar Secuencias"
+#: data/scripts/upgrade.php:334
+msgid ""
+"It is now possible to fill slides for timeline exhibit with a spreadsheet "
+"(csv, tsv) formatted according to {link}Knightslab{link_end}."
+msgstr ""
+"Ahora es posible rellenar las diapositivas de la exposición en línea de "
+"tiempo con una hoja de cálculo (csv, tsv) con el formato de {link}"
+"Knightslab{link_end}."
 
-#: views/public/timelines/browse.php:23
-msgid "You have no timelines."
-msgstr "No tiene Ud. ninguna secuencia. "
+#: data/scripts/upgrade.php:401
+msgid "The settings for exhibits were improved. You may check pages: {json}"
+msgstr ""
+"Se han mejorado los parámetros de las exposiciones. Puede revisar las "
+"páginas: {json}"
+
+#: data/scripts/upgrade.php:409
+msgid ""
+"It is now possible to fill a resource, asset or external url as main content "
+"or background for timeline exhibit."
+msgstr ""
+"Ahora es posible definir un recurso, un archivo o una url externa como "
+"contenido principal o fondo de la exposición en línea de tiempo."
+
+#: data/scripts/upgrade.php:414
+msgid ""
+"Furthermore, the file can be a native standard spreadsheet file (ods, "
+"OpenDocument Spreadsheet), avoiding issues with encoding and end of lines "
+"and allowing cells with multilines."
+msgstr ""
+"Además, el archivo puede ser una hoja de cálculo estándar nativa (ods, "
+"OpenDocument Spreadsheet), lo que evita problemas de codificación y de fin "
+"de línea y permite celdas con varias líneas."
+
+#: data/scripts/upgrade.php:421
+msgid ""
+"It is now possible to define a configuration for resource block in main "
+"settings."
+msgstr ""
+"Ahora es posible definir una configuración para el bloque de recurso en la "
+"configuración general."
+
+#: data/scripts/upgrade.php:428
+msgid ""
+"It is now possible to use value annotations as date source for timeline and "
+"timeline exhibit blocks."
+msgstr ""
+"Ahora es posible usar anotaciones de valores como fuente de fechas para los "
+"bloques de línea de tiempo y de exposición en línea de tiempo."
+
+#: data/scripts/upgrade.php:433
+msgid ""
+"The module {link}DataTypeEdtf{link_end} (Extended Date/Time Format) is now "
+"fully supported: dates, intervals, seasons, centuries (17XX), and decades "
+"(192X) are rendered natively without spurious times."
+msgstr ""
+"El módulo {link}DataTypeEdtf{link_end} (Extended Date/Time Format) es ahora "
+"totalmente compatible: fechas, intervalos, estaciones, siglos (17XX) y "
+"décadas (192X) se muestran de forma nativa sin horas parásitas."
+
+#: data/scripts/upgrade.php:445
+msgid ""
+"The values of the timelines are now displayed in the language of the site "
+"when the site setting \"Filter values based on site locale\" is set."
+msgstr ""
+"Los valores de las líneas de tiempo se muestran ahora en el idioma del sitio "
+"cuando está activada la opción del sitio \"Filtrar valores según la "
+"configuración regional del sitio\"."
+
+#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+msgid "Timeline (for resource blocks)"
+msgstr "Línea de tiempo (para bloques de recurso)"
+
+#: src/Form/SettingsFieldset.php:32
+msgid "Library"
+msgstr "Biblioteca"
+
+#: src/Form/SettingsFieldset.php:34
+msgid "Knightlab TimelineJS"
+msgstr "Knightlab TimelineJS"
+
+#: src/Form/SettingsFieldset.php:35
+msgid "Simile Timeline"
+msgstr "Simile Timeline"
+
+#: src/Form/SettingsFieldset.php:48 src/Form/TimelineFieldset.php:37
+msgid "Item title"
+msgstr "Título de la ficha"
+
+#: src/Form/SettingsFieldset.php:52 src/Form/SettingsFieldset.php:71
+#: src/Form/TimelineFieldset.php:41 src/Form/TimelineFieldset.php:59
+msgid "Automatic"
+msgstr "Automático"
+
+#: src/Form/SettingsFieldset.php:59 src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:94 src/Form/SettingsFieldset.php:111
+#: src/Form/SettingsFieldset.php:127 src/Form/SettingsFieldset.php:144
+#: src/Form/SettingsFieldset.php:207 src/Form/TimelineExhibitFieldset.php:34
+#: src/Form/TimelineExhibitFieldset.php:51
+#: src/Form/TimelineExhibitFieldset.php:66
+#: src/Form/TimelineExhibitFieldset.php:83
+#: src/Form/TimelineExhibitFieldset.php:98 src/Form/TimelineFieldset.php:48
+#: src/Form/TimelineFieldset.php:66 src/Form/TimelineFieldset.php:81
+#: src/Form/TimelineFieldset.php:97 src/Form/TimelineFieldset.php:112
+#: src/Form/TimelineFieldset.php:128 src/Form/TimelineFieldset.php:188
+msgid "Select a property…"
+msgstr "Seleccionar una propiedad…"
+
+#: src/Form/SettingsFieldset.php:67 src/Form/TimelineFieldset.php:55
+msgid "Item description"
+msgstr "Descripción de la ficha"
+
+#: src/Form/SettingsFieldset.php:86 src/Form/TimelineFieldset.php:73
+msgid "Item date"
+msgstr "Fecha de la ficha"
+
+#: src/Form/SettingsFieldset.php:102 src/Form/TimelineFieldset.php:88
+msgid "Item date: value annotation property"
+msgstr "Fecha de la ficha: propiedad de anotación de valor"
+
+#: src/Form/SettingsFieldset.php:103 src/Form/TimelineFieldset.php:89
+msgid ""
+"If set, the date will be extracted from the value annotation of the item "
+"date property above."
+msgstr ""
+"Si se define, la fecha se extraerá de la anotación de valor de la propiedad "
+"de fecha de la ficha indicada arriba."
+
+#: src/Form/SettingsFieldset.php:119 src/Form/TimelineFieldset.php:104
+msgid "Item end date"
+msgstr "Fecha de fin de la ficha"
+
+#: src/Form/SettingsFieldset.php:120 src/Form/TimelineFieldset.php:105
+msgid "If set, the process will use the other date as a start date."
+msgstr "Si se define, el proceso usará la otra fecha como fecha de inicio."
+
+#: src/Form/SettingsFieldset.php:135 src/Form/TimelineFieldset.php:119
+msgid "Item end date: value annotation property"
+msgstr "Fecha de fin de la ficha: propiedad de anotación de valor"
+
+#: src/Form/SettingsFieldset.php:136 src/Form/TimelineFieldset.php:120
+msgid ""
+"If set, the end date will be extracted from the value annotation of the item "
+"end date property above."
+msgstr ""
+"Si se define, la fecha de fin se extraerá de la anotación de valor de la "
+"propiedad de fecha de fin de la ficha indicada arriba."
+
+#: src/Form/SettingsFieldset.php:152 src/Form/TimelineExhibitFieldset.php:106
+#: src/Form/TimelineFieldset.php:135
+msgid "Metadata to append for custom timeline"
+msgstr "Metadatos que añadir para una línea de tiempo personalizada"
+
+#: src/Form/SettingsFieldset.php:157 src/Form/SettingsFieldset.php:180
+#: src/Form/TimelineExhibitFieldset.php:111
+#: src/Form/TimelineExhibitFieldset.php:133 src/Form/TimelineFieldset.php:140
+#: src/Form/TimelineFieldset.php:162
+msgid "Resource class label"
+msgstr "Etiqueta de la clase de recurso"
+
+#: src/Form/SettingsFieldset.php:167 src/Form/SettingsFieldset.php:190
+#: src/Form/TimelineExhibitFieldset.php:121
+#: src/Form/TimelineExhibitFieldset.php:143 src/Form/TimelineFieldset.php:150
+#: src/Form/TimelineFieldset.php:172
+msgid "Select a metadata…"
+msgstr "Seleccionar un metadato…"
+
+#: src/Form/SettingsFieldset.php:175 src/Form/TimelineExhibitFieldset.php:128
+#: src/Form/TimelineFieldset.php:157
+msgid "Metadata to use as group"
+msgstr "Metadato que usar como grupo"
+
+#: src/Form/SettingsFieldset.php:198 src/Form/TimelineFieldset.php:179
+msgid "Group: value annotation property"
+msgstr "Grupo: propiedad de anotación de valor"
+
+#: src/Form/SettingsFieldset.php:199 src/Form/TimelineFieldset.php:180
+msgid ""
+"If set, the group will be extracted from the value annotation of the group "
+"property above."
+msgstr ""
+"Si se define, el grupo se extraerá de la anotación de valor de la propiedad "
+"de grupo indicada arriba."
+
+#: src/Form/SettingsFieldset.php:215 src/Form/TimelineExhibitFieldset.php:150
+#: src/Form/TimelineFieldset.php:195
+msgid "Default group"
+msgstr "Grupo por defecto"
+
+#: src/Form/SettingsFieldset.php:227 src/Form/TimelineFieldset.php:207
+msgid "Render year"
+msgstr "Mostrar año"
+
+#: src/Form/SettingsFieldset.php:228 src/Form/TimelineFieldset.php:208
+msgid ""
+"When a date is a single year, like \"1066\", the value should be interpreted "
+"to be displayed on the timeline."
+msgstr ""
+"Cuando una fecha es un año solo, como \"1066\", el valor debe interpretarse "
+"para mostrarse en la línea de tiempo."
+
+#: src/Form/SettingsFieldset.php:230 src/Form/TimelineFieldset.php:210
+msgid "Pick first January"
+msgstr "Tomar el 1 de enero"
+
+#: src/Form/SettingsFieldset.php:231 src/Form/TimelineFieldset.php:211
+msgid "Pick first July"
+msgstr "Tomar el 1 de julio"
+
+#: src/Form/SettingsFieldset.php:232 src/Form/TimelineFieldset.php:212
+msgid "Mark entire year"
+msgstr "Marcar el año completo"
+
+#: src/Form/SettingsFieldset.php:233 src/Form/TimelineFieldset.php:213
+msgid "Skip the resource"
+msgstr "Omitir el recurso"
+
+#: src/Form/SettingsFieldset.php:245 src/Form/TimelineFieldset.php:224
+msgid "Center date"
+msgstr "Fecha central"
+
+#: src/Form/SettingsFieldset.php:246 src/Form/TimelineFieldset.php:225
+msgid ""
+"Set the default center date for the timeline. The format should be \"YYYY-MM-"
+"DD\". An empty value means \"now\", \"0000-00-00\" the earliest date, and "
+"\"9999-99-99\" the latest date."
+msgstr ""
+"Define la fecha central por defecto de la línea de tiempo. El formato debe "
+"ser \"YYYY-MM-DD\". Un valor vacío significa \"ahora\", \"0000-00-00\" la "
+"fecha más antigua y \"9999-99-99\" la más reciente."
+
+#: src/Form/SettingsFieldset.php:260 src/Form/TimelineExhibitFieldset.php:176
+#: src/Form/TimelineFieldset.php:238
+msgid "Eras/Periods"
+msgstr "Eras/Periodos"
+
+#: src/Form/SettingsFieldset.php:261 src/Form/TimelineExhibitFieldset.php:177
+#: src/Form/TimelineFieldset.php:239
+msgid ""
+"Write one era by line like \"Summer 2024 = 2024-06-20/2024-09-21\". Year can "
+"be set alone. Require Knightlab."
+msgstr ""
+"Escriba una era por línea, por ejemplo \"Verano 2024 = "
+"2024-06-20/2024-09-21\". El año puede indicarse solo. Requiere Knightlab."
+
+#: src/Form/SettingsFieldset.php:275 src/Form/TimelineExhibitFieldset.php:190
+#: src/Form/TimelineFieldset.php:252
+msgid "Markers for well-known or extra events"
+msgstr "Marcadores para acontecimientos conocidos o adicionales"
+
+#: src/Form/SettingsFieldset.php:276 src/Form/TimelineExhibitFieldset.php:191
+#: src/Form/TimelineFieldset.php:253
+msgid ""
+"Write one markers by line like \"Night of the 4th August = 1789-08-04 = "
+"Abolition of feudalism in France\". Year can be set alone. Require Knightlab."
+msgstr ""
+"Escriba un marcador por línea, por ejemplo \"Noche del 4 de agosto = "
+"1789-08-04 = Abolición del feudalismo en Francia\". El año puede indicarse "
+"solo. Requiere Knightlab."
+
+#: src/Form/SettingsFieldset.php:295 src/Form/TimelineFieldset.php:271
+msgid "Thumbnail to use"
+msgstr "Miniatura que usar"
+
+#: src/Form/SettingsFieldset.php:297 src/Form/TimelineFieldset.php:273
+msgid "Square"
+msgstr "Cuadrada"
+
+#: src/Form/SettingsFieldset.php:299 src/Form/TimelineFieldset.php:275
+msgid "Large"
+msgstr "Grande"
+
+#: src/Form/SettingsFieldset.php:300 src/Form/TimelineFieldset.php:276
+msgid "Original (not recommended)"
+msgstr "Original (no recomendado)"
+
+#: src/Form/SettingsFieldset.php:313 src/Form/TimelineFieldset.php:288
+msgid "Use the specific thumbnail of the resource if any"
+msgstr "Usar la miniatura específica del recurso si existe"
+
+#: src/Form/SettingsFieldset.php:325 src/Form/TimelineFieldset.php:299
+msgid "Timeline viewer params"
+msgstr "Parámetros del visor de la línea de tiempo"
+
+#: src/Form/SettingsFieldset.php:326 src/Form/TimelineExhibitFieldset.php:210
+#: src/Form/TimelineFieldset.php:300
+msgid ""
+"Set the default params of the viewer as json, or let empty for the included "
+"default."
+msgstr ""
+"Defina los parámetros por defecto del visor en json, o déjelo vacío para "
+"usar los valores por defecto incluidos."
+
+#: src/Form/SettingsFieldset.php:339 src/Form/TimelineExhibitFieldset.php:223
+#: src/Form/TimelineFieldset.php:312
+msgid "Open links in current browse tab"
+msgstr "Abrir los enlaces en la pestaña actual"
+
+#: src/Form/TimelineExhibitFieldset.php:26
+msgid "Start date property"
+msgstr "Propiedad de fecha de inicio"
+
+#: src/Form/TimelineExhibitFieldset.php:27
+msgid "Date to use from the attachement when no date is set."
+msgstr "Fecha del adjunto que usar cuando no se indica ninguna fecha."
+
+#: src/Form/TimelineExhibitFieldset.php:42
+msgid "Start date: value annotation property"
+msgstr "Fecha de inicio: propiedad de anotación de valor"
+
+#: src/Form/TimelineExhibitFieldset.php:43
+msgid ""
+"If set, the start date will be extracted from the value annotation of the "
+"start date property above."
+msgstr ""
+"Si se define, la fecha de inicio se extraerá de la anotación de valor de la "
+"propiedad de fecha de inicio indicada arriba."
+
+#: src/Form/TimelineExhibitFieldset.php:58
+msgid "End date property"
+msgstr "Propiedad de fecha de fin"
+
+#: src/Form/TimelineExhibitFieldset.php:59
+msgid "End date to use from the attachement when no end date is set."
+msgstr ""
+"Fecha de fin del adjunto que usar cuando no se indica ninguna fecha de fin."
+
+#: src/Form/TimelineExhibitFieldset.php:74
+msgid "End date: value annotation property"
+msgstr "Fecha de fin: propiedad de anotación de valor"
+
+#: src/Form/TimelineExhibitFieldset.php:75
+msgid ""
+"If set, the end date will be extracted from the value annotation of the end "
+"date property above."
+msgstr ""
+"Si se define, la fecha de fin se extraerá de la anotación de valor de la "
+"propiedad de fecha de fin indicada arriba."
+
+#: src/Form/TimelineExhibitFieldset.php:90
+msgid "Credit property"
+msgstr "Propiedad de créditos"
+
+#: src/Form/TimelineExhibitFieldset.php:91
+msgid ""
+"Credit to use from the attachement when no credit is set (generally creator "
+"or rights)."
+msgstr ""
+"Créditos del adjunto que usar cuando no se indican créditos (generalmente "
+"creador o derechos)."
+
+#: src/Form/TimelineExhibitFieldset.php:161
+msgid "Scale"
+msgstr "Escala"
+
+#: src/Form/TimelineExhibitFieldset.php:163
+msgid "Human"
+msgstr "Humana"
+
+#: src/Form/TimelineExhibitFieldset.php:164
+msgid "Cosmological"
+msgstr "Cosmológica"
+
+#: src/Form/TimelineExhibitFieldset.php:237
+msgid ""
+"Spreadsheet filename or url (csv or tsv) to fill following exhibit slides "
+"automatically"
+msgstr ""
+"Nombre de archivo o url de la hoja de cálculo (csv o tsv) para rellenar "
+"automáticamente las diapositivas siguientes"
+
+#: src/Form/TimelineExhibitFieldset.php:238
+msgid ""
+"Spreadsheet filename or url (ods, csv or tsv) to fill following exhibit "
+"slides automatically"
+msgstr ""
+"Nombre de archivo o url de la hoja de cálculo (ods, csv o tsv) para rellenar "
+"automáticamente las diapositivas siguientes"
+
+#: src/Form/TimelineExhibitFieldset.php:239
+msgid ""
+"The file may be uploaded via the module Easy Admin or an url.\n"
+"The column \"Media\" may be a numeric item or media id,  asset/xxx, any url "
+"to a media, or a item identifier (Dublin Core).\n"
+"When Media is a resource, other columns will be filled when empty (title, "
+"description, dates).\n"
+"Warning: when a valid file is uploaded, all existing slides will be "
+"replaced. The page should be saved to regenerate slides."
+msgstr ""
+"El archivo puede subirse mediante el módulo Easy Admin o una url.\n"
+"La columna \"Media\" puede ser un id numérico de ficha o de medio, asset/"
+"xxx, cualquier url hacia un medio o un identificador de ficha (Dublin "
+"Core).\n"
+"Cuando Media es un recurso, las demás columnas se rellenarán si están vacías "
+"(título, descripción, fechas).\n"
+"Atención: cuando se sube un archivo válido, se sustituyen todas las "
+"diapositivas existentes. La página debe guardarse para regenerar las "
+"diapositivas."
+
+#: src/Form/TimelineExhibitFieldset.php:258
+msgid "Slides"
+msgstr "Diapositivas"
+
+#: src/Form/TimelineExhibitFieldset.php:284
+msgid "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+msgstr "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+
+#: src/Form/TimelineExhibitFieldset.php:315
+msgid "Main content: Resource"
+msgstr "Contenido principal: recurso"
+
+#: src/Form/TimelineExhibitFieldset.php:328
+msgid "Main content: Or asset"
+msgstr "Contenido principal: o recurso (asset)"
+
+#: src/Form/TimelineExhibitFieldset.php:338
+msgid "Main content: Or external media"
+msgstr "Contenido principal: o medio externo"
+
+#: src/Form/TimelineExhibitFieldset.php:353
+msgid "Era"
+msgstr "Era"
+
+#: src/Form/TimelineExhibitFieldset.php:366
+msgid "Start date"
+msgstr "Fecha de inicio"
+
+#: src/Form/TimelineExhibitFieldset.php:379
+msgid "Display date for start"
+msgstr "Fecha de inicio mostrada"
+
+#: src/Form/TimelineExhibitFieldset.php:389
+msgid "End date"
+msgstr "Fecha de fin"
+
+#: src/Form/TimelineExhibitFieldset.php:402
+msgid "Display date for end"
+msgstr "Fecha de fin mostrada"
+
+#: src/Form/TimelineExhibitFieldset.php:412
+msgid "Display main date"
+msgstr "Fecha principal mostrada"
+
+#: src/Form/TimelineExhibitFieldset.php:422
+msgid "Headline"
+msgstr "Titular"
+
+#: src/Form/TimelineExhibitFieldset.php:454
+msgid "Credit"
+msgstr "Créditos"
+
+#: src/Form/TimelineExhibitFieldset.php:466
+msgid "Background: Resource"
+msgstr "Fondo: recurso"
+
+#: src/Form/TimelineExhibitFieldset.php:479
+msgid "Background: Or asset"
+msgstr "Fondo: o recurso (asset)"
+
+#: src/Form/TimelineExhibitFieldset.php:489
+msgid "Background: Or external file"
+msgstr "Fondo: o archivo externo"
+
+#: src/Form/TimelineExhibitFieldset.php:501
+msgid "Background: Or color"
+msgstr "Fondo: o color"
+
+#: src/Form/TimelineExhibitFieldset.php:502
+msgid "A css color as hexadecimal or keyword."
+msgstr "Un color css en hexadecimal o palabra clave."
+
+#: src/Form/TimelineExhibitFieldset.php:524
+msgid "Add another slide"
+msgstr "Añadir otra diapositiva"
+
+#: src/Form/TimelineExhibitFieldset.php:535
+msgid "Remove this slide"
+msgstr "Eliminar esta diapositiva"
+
+#: src/Form/TimelineFieldset.php:22
+msgid "Search pool query"
+msgstr "Consulta de selección de fichas"
+
+#: src/Form/TimelineFieldset.php:23
+msgid ""
+"Restrict timeline to a particular subset of resources, for example a site."
+msgstr ""
+"Limitar la línea de tiempo a un subconjunto de recursos, por ejemplo un "
+"sitio."
+
+#: src/Controller/ApiController.php:91
+msgid "A well-formed url or a query is needed to get a timeline."
+msgstr ""
+"Se necesita una url bien formada o una consulta para obtener una línea de "
+"tiempo."
+
+#: src/Controller/ApiController.php:101
+msgid "Block or resource not found"
+msgstr "Bloque o recurso no encontrado"
+
+#: src/Controller/ApiController.php:125
+#, php-format
+msgid "Id %d is not a timeline."
+msgstr "El id %d no es una línea de tiempo."
+
+#: src/Site/ResourcePageBlockLayout/Timeline.php:16
+#: src/Site/BlockLayout/Timeline.php:41
+msgid "Timeline"
+msgstr "Línea de tiempo"
+
+#: src/Site/ResourcePageBlockLayout/TimelineKnightlab.php:16
+msgid "Timeline (Knightlab)"
+msgstr "Línea de tiempo (Knightlab)"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:93
+msgid "Timeline Exhibit"
+msgstr "Exposición en línea de tiempo"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:522
+msgid "A spreadsheet file path was set, but the Easy Admin is not enabled."
+msgstr ""
+"Se ha indicado la ruta de una hoja de cálculo, pero el módulo Easy Admin no "
+"está activado."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:524
+msgid ""
+"The spreadsheet file path cannot contains a double \".\" in its path for "
+"security."
+msgstr ""
+"Por seguridad, la ruta de la hoja de cálculo no puede contener un doble \"."
+"\"."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:526
+msgid "The spreadsheet file path contains forbidden characters."
+msgstr "La ruta de la hoja de cálculo contiene caracteres prohibidos."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:530
+msgid "The spreadsheet file is not readable."
+msgstr "La hoja de cálculo no se puede leer."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:532
+msgid "The spreadsheet file is empty."
+msgstr "La hoja de cálculo está vacía."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:587
+msgid ""
+"The exact list of 19 headers of a Knightlab spreadsheet should be used: "
+"check {list}."
+msgstr ""
+"Debe usarse la lista exacta de los 19 encabezados de una hoja de cálculo "
+"Knightlab: consulte {list}."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:603
+msgid "Spreadsheet row #{index}: The cell content is invalid: {content}"
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el contenido de la celda no es "
+"válido: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:616
+msgid "Spreadsheet row #{index}: The Media \"{media}\" is an unknown resource."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el Media \"{media}\" es un recurso "
+"desconocido."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:627
+msgid "Spreadsheet row #{index}: The asset \"{asset}\" is unknown."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el recurso (asset) \"{asset}\" es "
+"desconocido."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:668
+msgid "Spreadsheet row #{index}: column Media is invalid: {content}"
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: la columna Media no es válida: "
+"{content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:685
+msgid "Spreadsheet row #{index}: The Type \"{type}\" is unmanaged."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el tipo \"{type}\" no está "
+"gestionado."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:698
+msgid ""
+"Spreadsheet row #{index}: The start month \"{month}\" is set, but the year "
+"is empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el mes de inicio \"{month}\" está "
+"definido, pero el año está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:704
+msgid ""
+"Spreadsheet row #{index}: The start day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el día de inicio \"{day}\" está "
+"definido, pero el mes está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:710
+msgid ""
+"Spreadsheet row #{index}: The start time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: la hora de inicio \"{time}\" está "
+"definida, pero el día está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:729
+msgid ""
+"Spreadsheet row #{index}: The end month \"{month}\" is set, but the year is "
+"empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el mes de fin \"{month}\" está "
+"definido, pero el año está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:735
+msgid ""
+"Spreadsheet row #{index}: The end day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: el día de fin \"{day}\" está "
+"definido, pero el mes está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:741
+msgid ""
+"Spreadsheet row #{index}: The end time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: la hora de fin \"{time}\" está "
+"definida, pero el día está vacío."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:761
+msgid "Spreadsheet row #{index}: A start year is required, except for title."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: se requiere un año de inicio, salvo "
+"para el título."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:770
+msgid ""
+"Spreadsheet row #{index}: A slide with type \"Era\" should have a start and "
+"an end date."
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: una diapositiva de tipo \"Era\" debe "
+"tener una fecha de inicio y una fecha de fin."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:808
+msgid "Spreadsheet row #{index}: column Background is invalid: {content}"
+msgstr ""
+"Fila n.º {index} de la hoja de cálculo: la columna Background no es válida: "
+"{content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:834
+msgid ""
+"The support of OpenDocument Spreadsheet requires php version 8.1 or greater."
+msgstr ""
+"La compatibilidad con OpenDocument Spreadsheet requiere la versión 8.1 de "
+"php o superior."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:940
+msgid "Some headers are duplicated."
+msgstr "Algunos encabezados están duplicados."
+
+#: src/Site/BlockLayout/Timeline.php:89
+msgid ""
+"The config of the Timeline viewer is not a valid json object. Nevertheless, "
+"the data are saved and it will be passed as it."
+msgstr ""
+"La configuración del visor de la línea de tiempo no es un objeto json "
+"válido. No obstante, los datos se guardan y se transmitirán tal cual."
+
+#: config/module.config.php:30
+msgid "Simile (use internal assets)"
+msgstr "Simile (usa recursos internos)"
+
+#: config/module.config.php:31
+msgid "Simile online (use online js/css)"
+msgstr "Simile en línea (usa js/css en línea)"
+
+#: config/module.config.php:32
+msgid "Knightlab"
+msgstr "Knightlab"
+
+#~ msgid ""
+#~ "<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
+#~ "          will remove all custom Timeline records."
+#~ msgstr ""
+#~ "<strong>Advertencia</strong>:Desinstalando el programa adicional Neatline "
+#~ "Time. Se eliminará todos los archivos a medida de Timeline. "
+
+#~ msgid "Item Date"
+#~ msgstr "Fecha del punto"
+
+#~ msgid ""
+#~ "The date field to use to retrieve and display items on a timeline. "
+#~ "Default is DC:Date."
+#~ msgstr ""
+#~ "Este campo de la fecha para usar, recuperar y exponer puntos en la "
+#~ "secuencia. La opción por defecto es DC:Date."
+
+#~ msgid "Item Title"
+#~ msgstr "Título del punto."
+
+#~ msgid ""
+#~ "The title field to use when displaying an item on a timeline. Default is "
+#~ "DC:Title"
+#~ msgstr ""
+#~ "El campo del título que se usa mientras se expone un punto en la "
+#~ "secuencia. La opción por defecto es DC:Title"
+
+#~ msgid "Item Description"
+#~ msgstr "Descripción del punto"
+
+#~ msgid ""
+#~ "The description field to use when displaying an item on a timeline. "
+#~ "Default is DC:Description"
+#~ msgstr ""
+#~ "El campo de descripción que se usa mientras se expone un punto en la "
+#~ "secuencia. La opción por defecto es DC:Description"
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully added!"
+#~ msgstr "Se agregó la secuencia \"%s\"!"
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully changed!"
+#~ msgstr "Se cambió la secuencia \"%s\"!"
+
+#, php-format
+#~ msgid "The timeline \"%s\" was successfully deleted!"
+#~ msgstr "Se borró la secuencia \"%s\"!"
+
+#, php-format
+#~ msgid ""
+#~ "This will delete the timeline \"%s\" and its associated metadata. This "
+#~ "will not delete any items associated with this timeline."
+#~ msgstr ""
+#~ "Esto borrará la secuencia \"%s\" y sus metadatos asociados. No borrará "
+#~ "ningún campo de datos asociado con esta secuencia. "
+
+#~ msgid "A title for your timeline."
+#~ msgstr "Un título para su secuencia. "
+
+#~ msgid "A description for your timeline."
+#~ msgstr "Una descripción para su secuencia. "
+
+#~ msgid "Status"
+#~ msgstr "Estatus"
+
+#~ msgid "Whether the timeline is public or not."
+#~ msgstr "Determina si esta secuencia es pública o no"
+
+#~ msgid "Whether the timeline is featured or not."
+#~ msgstr "Determina si esta secuencia se destaca o no"
+
+#~ msgid "Save Timeline"
+#~ msgstr "Guardar la secuencia"
+
+#~ msgid "No"
+#~ msgstr "No"
+
+#~ msgid "Yes"
+#~ msgstr "Sí"
+
+#~ msgid "Cannot associate the timeline with a user who doesn't exist."
+#~ msgstr "No se puede asociar la secuencia con un usuario que no existe."
+
+#~ msgid "Neatline Time | Add a Timeline"
+#~ msgstr "Neatline Time | Agregar una secuencia "
+
+#~ msgid "Neatline Time | Browse Timelines"
+#~ msgstr "Neatline Time | Buscar Secuencias"
+
+#~ msgid "Add a Timeline"
+#~ msgstr "Añadir una secuencia "
+
+#~ msgid "Edit Metadata"
+#~ msgstr "Editar metadatos"
+
+#~ msgid "Edit Item Query"
+#~ msgstr "Editar campo de consulta"
+
+#~ msgid "There are no timelines."
+#~ msgstr "No hay ninguna secuencia "
+
+#, php-format
+#~ msgid "Neatline Time | Edit \"%s\" Metadata"
+#~ msgstr "Neatline Time | Editar Metadatos \"%s\""
+
+#, php-format
+#~ msgid "Neatline Time | Edit \"%s\" Items Query"
+#~ msgstr "Neatline Time | Editar Metadatos \"%s\" Campo de Consulta"
+
+#, php-format
+#~ msgid ""
+#~ "The &#8220;%s&#8221; timeline displays items that match the following "
+#~ "query:"
+#~ msgstr ""
+#~ "La secuencia &#8220;%s&#8221; visualiza campos de datos que no "
+#~ "corresponden con la siguiente consulta:"
+
+#, php-format
+#~ msgid "Neatline Time | %s"
+#~ msgstr "Neatline Time | %s"
+
+#~ msgid "Edit Items Query"
+#~ msgstr "Editar Campos de Consulta"
+
+#~ msgid "Items Query"
+#~ msgstr "Campos de Consulta"
+
+#~ msgid "Browse Timelines"
+#~ msgstr "Buscar Secuencias"
+
+#~ msgid "You have no timelines."
+#~ msgstr "No tiene Ud. ninguna secuencia. "

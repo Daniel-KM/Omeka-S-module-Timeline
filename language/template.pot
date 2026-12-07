@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -169,6 +169,12 @@ msgid ""
 "The module {link}DataTypeEdtf{link_end} (Extended Date/Time Format) is now "
 "fully supported: dates, intervals, seasons, centuries (17XX), and decades "
 "(192X) are rendered natively without spurious times."
+msgstr ""
+
+#: data/scripts/upgrade.php:445
+msgid ""
+"The values of the timelines are now displayed in the language of the site "
+"when the site setting \"Filter values based on site locale\" is set."
 msgstr ""
 
 #: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
@@ -668,8 +674,8 @@ msgstr ""
 
 #: src/Site/BlockLayout/TimelineExhibit.php:770
 msgid ""
-"Spreadsheet row #{index}: A slide with type \"Era\" should have a stard and "
-"a end end date."
+"Spreadsheet row #{index}: A slide with type \"Era\" should have a start and "
+"an end date."
 msgstr ""
 
 #: src/Site/BlockLayout/TimelineExhibit.php:808

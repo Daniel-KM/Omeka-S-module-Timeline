@@ -1,172 +1,809 @@
 # Translation for the Neatline Time plugin for Omeka.
-# 
+#
 # Translators:
 msgid ""
 msgstr ""
 "Project-Id-Version: Neatline\n"
-"Report-Msgid-Bugs-To: http://github.com/scholarslab/\n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
 "PO-Revision-Date: 2012-06-18 15:59+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Finnish (Finland) (http://www.transifex.com/projects/p/neatline/language/fi_FI/)\n"
+"Language-Team: Finnish (Finland) (http://www.transifex.com/projects/p/"
+"neatline/language/fi_FI/)\n"
+"Language: fi_FI\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fi_FI\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: NeatlineTimePlugin.php:207
+#: data/scripts/upgrade.php:42 Module.php:62
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Moduuli %1$s on päivitettävä versioon %2$s tai uudempaan."
+
+#: data/scripts/upgrade.php:46 data/scripts/upgrade.php:61
+#: data/scripts/upgrade.php:318
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Puuttuva vaatimus. Päivitys ei onnistu."
+
+#: data/scripts/upgrade.php:53 Module.php:54
+#, php-format
+msgid "The module %1$s requires PHP %2$s or later."
+msgstr "Moduuli %1$s vaatii PHP:n version %2$s tai uudemman."
+
+#: src/Controller/ApiController.php:269
+msgid "Method Not Allowed"
+msgstr "Menetelmä ei ole sallittu"
+
+#: src/Mvc/Controller/Plugin/AbstractTimelineData.php:262
+#: src/Mvc/Controller/Plugin/TimelineExhibitData.php:263
+msgid "Events"
+msgstr "Tapahtumat"
+
+#: view/common/block-layout/admin/timeline-form.phtml:19
 msgid ""
-"<strong>Warning</strong>: Uninstalling the Neatline Time plugin\n"
-"          will remove all custom Timeline records."
+"Items can be selected in the whole base or in a limited list via the query "
+"below."
 msgstr ""
+"Aineistot voidaan valita koko tietokannasta tai rajatusta joukosta alla "
+"olevan hakulauseen avulla."
 
-#: config_form.php:2
-msgid "Item Date"
+#: view/common/block-layout/admin/timeline-form.phtml:20
+msgid "The default item pool is the current site one."
+msgstr "Oletusarvoinen aineistojoukko on nykyisen sivuston joukko."
+
+#: view/common/block-layout/admin/timeline-form.phtml:21
+msgid "Items without a date are automatically filtered."
 msgstr ""
+"Aineistot, joilla ei ole päivämäärää, suodatetaan automaattisesti pois."
 
-#: config_form.php:8
+#: view/common/block-layout/admin/timeline-form.phtml:23
+#, php-format
+msgid "There are currently %s items in this timeline’s pool."
+msgstr "Tämän aikajanan aineistojoukossa on tällä hetkellä %s aineistoa."
+
+#: view/common/block-layout/admin/timeline-form.phtml:27
 msgid ""
-"The date field to use to retrieve and display items on a timeline. Default "
-"is DC:Date."
+"There are more than 100 items, so the timeline won’t be usable and may "
+"display slowly or causes an overload. It is recommended to limit pool with "
+"the query below."
 msgstr ""
+"Aineistoja on yli 100, joten aikajana ei ole käyttökelpoinen ja se voi näkyä "
+"hitaasti tai aiheuttaa ylikuormitusta. Aineistojoukkoa kannattaa rajata alla "
+"olevalla hakulauseella."
 
-#: config_form.php:14
-msgid "Item Title"
-msgstr ""
-
-#: config_form.php:21
+#: view/common/block-layout/admin/timeline-form.phtml:31
 msgid ""
-"The title field to use when displaying an item on a timeline. Default is "
-"DC:Title"
+"Warning: Advanced features (eras, groups, etc.) are available only with the "
+"layout \"Knightlab\" that should be set in the config of the block if needed."
 msgstr ""
+"Varoitus: lisäominaisuudet (aikakaudet, ryhmät jne.) ovat käytettävissä vain "
+"asettelulla \"Knightlab\", joka tulee tarvittaessa määrittää lohkon "
+"asetuksissa."
 
-#: config_form.php:27
-msgid "Item Description"
-msgstr ""
+#: view/common/block-layout/admin/timeline-form.phtml:33
+msgid "collapse"
+msgstr "supista"
 
-#: config_form.php:33
-msgid ""
-"The description field to use when displaying an item on a timeline. Default "
-"is DC:Description"
-msgstr ""
+#: data/scripts/upgrade.php:127
+msgid "The json is now built dynamically from the url /api/timeline."
+msgstr "Json muodostetaan nyt dynaamisesti osoitteesta /api/timeline."
 
-#: controllers/TimelinesController.php:120
-#, php-format
-msgid "The timeline \"%s\" was successfully added!"
-msgstr ""
-
-#: controllers/TimelinesController.php:128
-#, php-format
-msgid "The timeline \"%s\" was successfully changed!"
-msgstr ""
-
-#: controllers/TimelinesController.php:136
-#, php-format
-msgid "The timeline \"%s\" was successfully deleted!"
-msgstr ""
-
-#: controllers/TimelinesController.php:144
-#, php-format
-msgid ""
-"This will delete the timeline \"%s\" and its associated metadata. This will "
-"not delete any items associated with this timeline."
-msgstr ""
-
-#: forms/timeline.php:17
-msgid "A title for your timeline."
-msgstr ""
-
-#: forms/timeline.php:23
-msgid "A description for your timeline."
-msgstr ""
-
-#: forms/timeline.php:29
-msgid "Status"
-msgstr ""
-
-#: forms/timeline.php:30
-msgid "Whether the timeline is public or not."
-msgstr ""
-
-#: forms/timeline.php:37
-msgid "Whether the timeline is featured or not."
-msgstr ""
-
-#: forms/timeline.php:43
-msgid "Save Timeline"
-msgstr ""
-
-#: helpers/NeatlineTimeFunctions.php:292
-msgid "No"
-msgstr ""
-
-#: helpers/NeatlineTimeFunctions.php:292
-msgid "Yes"
-msgstr ""
-
-#: models/NeatlineTimeTimeline.php:93
-msgid "Cannot associate the timeline with a user who doesn't exist."
-msgstr ""
-
-#: views/admin/timelines/add.php:8
-msgid "Neatline Time | Add a Timeline"
-msgstr ""
-
-#: views/admin/timelines/browse.php:7
-msgid "Neatline Time | Browse Timelines"
-msgstr ""
-
-#: views/admin/timelines/browse.php:11 views/admin/timelines/browse.php:57
-msgid "Add a Timeline"
-msgstr ""
-
-#: views/admin/timelines/browse.php:21 views/admin/timelines/browse.php:34
-#: views/admin/timelines/show.php:15
-msgid "Edit Metadata"
-msgstr ""
-
-#: views/admin/timelines/browse.php:22 views/admin/timelines/browse.php:41
-msgid "Edit Item Query"
-msgstr ""
-
-#: views/admin/timelines/browse.php:57
-msgid "There are no timelines."
-msgstr ""
-
-#: views/admin/timelines/edit.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Metadata"
-msgstr ""
-
-#: views/admin/timelines/query.php:7
-#, php-format
-msgid "Neatline Time | Edit \"%s\" Items Query"
-msgstr ""
-
-#: views/admin/timelines/query.php:20 views/admin/timelines/show.php:27
+#: data/scripts/upgrade.php:214
 #, php-format
 msgid ""
-"The &#8220;%s&#8221; timeline displays items that match the following query:"
+"The setting \"heading\" was removed from blocks. A new block \"Heading\" "
+"(module BlockPlus) or \"Html\" was prepended to all blocks that had a filled "
+"heading. You may check pages for styles: %s"
 msgstr ""
+"Asetus \"heading\" poistettiin lohkoista. Uusi lohko \"Heading\" (moduuli "
+"BlockPlus) tai \"Html\" lisättiin kaikkien niiden lohkojen eteen, joilla oli "
+"täytetty otsikko. Voit tarkistaa sivujen tyylit: %s"
 
-#: views/admin/timelines/show.php:8
+#: data/scripts/upgrade.php:226
+msgid "timeline-simile-online"
+msgstr "timeline-simile-online"
+
+#: data/scripts/upgrade.php:227
+msgid "timeline-knightlab"
+msgstr "timeline-knightlab"
+
+#: data/scripts/upgrade.php:247
+msgid ""
+"It is now possible to add groups, eras and extra-markers, for example "
+"historical events, in timelines."
+msgstr ""
+"Aikajanoihin voi nyt lisätä ryhmiä, aikakausia ja lisämerkintöjä, "
+"esimerkiksi historiallisia tapahtumia."
+
+#: data/scripts/upgrade.php:252
+msgid ""
+"The timeline for Knightlab has been updated to avoid a js transformation. "
+"Check if you used the output of the api directly."
+msgstr ""
+"Knightlabin aikajana on päivitetty js-muunnoksen välttämiseksi. Tarkista, "
+"käytitkö api:n tulostetta suoraan."
+
+#: data/scripts/upgrade.php:313
 #, php-format
-msgid "Neatline Time | %s"
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it. Matching templates: %s"
 msgstr ""
+"Vanhentunut reitti \"timeline-block\" (osoitteelle \"/timeline/:block-id/"
+"events.json\") korvattiin reitillä \"api/timeline\". Tarkista vanhat "
+"teemasi, jos käytit sitä. Vastaavat mallit: %s"
 
-#: views/admin/timelines/show.php:16
-msgid "Edit Items Query"
+#: data/scripts/upgrade.php:321
+msgid ""
+"The deprecated route \"timeline-block\" (for url \"/timeline/:block-id/"
+"events.json\") was replaced by \"api/timeline\". Check your old themes if "
+"you used it."
 msgstr ""
+"Vanhentunut reitti \"timeline-block\" (osoitteelle \"/timeline/:block-id/"
+"events.json\") korvattiin reitillä \"api/timeline\". Tarkista vanhat "
+"teemasi, jos käytit sitä."
 
-#: views/admin/timelines/show.php:26
-msgid "Items Query"
-msgstr ""
+#: data/scripts/upgrade.php:327
+msgid ""
+"It is now possible to add a timeline to an item set as a resource page block."
+msgstr "Kokoelmaan voi nyt lisätä aikajanan aineistosivun lohkona."
 
-#: views/public/timelines/browse.php:7 views/public/timelines/browse.php:12
-msgid "Browse Timelines"
+#: data/scripts/upgrade.php:334
+msgid ""
+"It is now possible to fill slides for timeline exhibit with a spreadsheet "
+"(csv, tsv) formatted according to {link}Knightslab{link_end}."
 msgstr ""
+"Aikajananäyttelyn diat voi nyt täyttää laskentataulukolla (csv, tsv), joka "
+"on muotoiltu {link}Knightslab{link_end}-muodon mukaisesti."
 
-#: views/public/timelines/browse.php:23
-msgid "You have no timelines."
+#: data/scripts/upgrade.php:401
+msgid "The settings for exhibits were improved. You may check pages: {json}"
+msgstr "Näyttelyiden asetuksia on parannettu. Voit tarkistaa sivut: {json}"
+
+#: data/scripts/upgrade.php:409
+msgid ""
+"It is now possible to fill a resource, asset or external url as main content "
+"or background for timeline exhibit."
 msgstr ""
+"Aikajananäyttelyn pääsisällöksi tai taustaksi voi nyt määrittää aineiston, "
+"tiedoston tai ulkoisen url-osoitteen."
+
+#: data/scripts/upgrade.php:414
+msgid ""
+"Furthermore, the file can be a native standard spreadsheet file (ods, "
+"OpenDocument Spreadsheet), avoiding issues with encoding and end of lines "
+"and allowing cells with multilines."
+msgstr ""
+"Lisäksi tiedosto voi olla standardimuotoinen laskentataulukkotiedosto (ods, "
+"OpenDocument Spreadsheet), mikä välttää merkistökoodauksen ja rivinvaihtojen "
+"ongelmat ja sallii monirivisiä soluja."
+
+#: data/scripts/upgrade.php:421
+msgid ""
+"It is now possible to define a configuration for resource block in main "
+"settings."
+msgstr "Aineistolohkon kokoonpanon voi nyt määrittää pääasetuksissa."
+
+#: data/scripts/upgrade.php:428
+msgid ""
+"It is now possible to use value annotations as date source for timeline and "
+"timeline exhibit blocks."
+msgstr ""
+"Arvojen merkkauksia voi nyt käyttää päivämäärän lähteenä aikajana- ja "
+"aikajananäyttelylohkoissa."
+
+#: data/scripts/upgrade.php:433
+msgid ""
+"The module {link}DataTypeEdtf{link_end} (Extended Date/Time Format) is now "
+"fully supported: dates, intervals, seasons, centuries (17XX), and decades "
+"(192X) are rendered natively without spurious times."
+msgstr ""
+"Moduuli {link}DataTypeEdtf{link_end} (Extended Date/Time Format) on nyt "
+"täysin tuettu: päivämäärät, aikavälit, vuodenajat, vuosisadat (17XX) ja "
+"vuosikymmenet (192X) esitetään natiivisti ilman ylimääräisiä kellonaikoja."
+
+#: data/scripts/upgrade.php:445
+msgid ""
+"The values of the timelines are now displayed in the language of the site "
+"when the site setting \"Filter values based on site locale\" is set."
+msgstr ""
+"Aikajanojen arvot näytetään nyt sivuston kielellä, kun sivuston asetus "
+"\"Suodata arvot sivuston kielen perusteella\" on käytössä."
+
+#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+msgid "Timeline (for resource blocks)"
+msgstr "Aikajana (aineistolohkoille)"
+
+#: src/Form/SettingsFieldset.php:32
+msgid "Library"
+msgstr "Kirjasto"
+
+#: src/Form/SettingsFieldset.php:34
+msgid "Knightlab TimelineJS"
+msgstr "Knightlab TimelineJS"
+
+#: src/Form/SettingsFieldset.php:35
+msgid "Simile Timeline"
+msgstr "Simile-aikajana"
+
+#: src/Form/SettingsFieldset.php:48 src/Form/TimelineFieldset.php:37
+msgid "Item title"
+msgstr "Aineiston nimeke"
+
+#: src/Form/SettingsFieldset.php:52 src/Form/SettingsFieldset.php:71
+#: src/Form/TimelineFieldset.php:41 src/Form/TimelineFieldset.php:59
+msgid "Automatic"
+msgstr "Automaattinen"
+
+#: src/Form/SettingsFieldset.php:59 src/Form/SettingsFieldset.php:78
+#: src/Form/SettingsFieldset.php:94 src/Form/SettingsFieldset.php:111
+#: src/Form/SettingsFieldset.php:127 src/Form/SettingsFieldset.php:144
+#: src/Form/SettingsFieldset.php:207 src/Form/TimelineExhibitFieldset.php:34
+#: src/Form/TimelineExhibitFieldset.php:51
+#: src/Form/TimelineExhibitFieldset.php:66
+#: src/Form/TimelineExhibitFieldset.php:83
+#: src/Form/TimelineExhibitFieldset.php:98 src/Form/TimelineFieldset.php:48
+#: src/Form/TimelineFieldset.php:66 src/Form/TimelineFieldset.php:81
+#: src/Form/TimelineFieldset.php:97 src/Form/TimelineFieldset.php:112
+#: src/Form/TimelineFieldset.php:128 src/Form/TimelineFieldset.php:188
+msgid "Select a property…"
+msgstr "Valitse ominaisuus…"
+
+#: src/Form/SettingsFieldset.php:67 src/Form/TimelineFieldset.php:55
+msgid "Item description"
+msgstr "Aineiston kuvaus"
+
+#: src/Form/SettingsFieldset.php:86 src/Form/TimelineFieldset.php:73
+msgid "Item date"
+msgstr "Aineiston päivämäärä"
+
+#: src/Form/SettingsFieldset.php:102 src/Form/TimelineFieldset.php:88
+msgid "Item date: value annotation property"
+msgstr "Aineiston päivämäärä: arvon merkkauksen ominaisuus"
+
+#: src/Form/SettingsFieldset.php:103 src/Form/TimelineFieldset.php:89
+msgid ""
+"If set, the date will be extracted from the value annotation of the item "
+"date property above."
+msgstr ""
+"Jos asetettu, päivämäärä poimitaan yllä olevan aineiston "
+"päivämääräominaisuuden arvon merkkauksesta."
+
+#: src/Form/SettingsFieldset.php:119 src/Form/TimelineFieldset.php:104
+msgid "Item end date"
+msgstr "Aineiston loppupäivämäärä"
+
+#: src/Form/SettingsFieldset.php:120 src/Form/TimelineFieldset.php:105
+msgid "If set, the process will use the other date as a start date."
+msgstr "Jos asetettu, toista päivämäärää käytetään alkupäivämääränä."
+
+#: src/Form/SettingsFieldset.php:135 src/Form/TimelineFieldset.php:119
+msgid "Item end date: value annotation property"
+msgstr "Aineiston loppupäivämäärä: arvon merkkauksen ominaisuus"
+
+#: src/Form/SettingsFieldset.php:136 src/Form/TimelineFieldset.php:120
+msgid ""
+"If set, the end date will be extracted from the value annotation of the item "
+"end date property above."
+msgstr ""
+"Jos asetettu, loppupäivämäärä poimitaan yllä olevan aineiston "
+"loppupäivämääräominaisuuden arvon merkkauksesta."
+
+#: src/Form/SettingsFieldset.php:152 src/Form/TimelineExhibitFieldset.php:106
+#: src/Form/TimelineFieldset.php:135
+msgid "Metadata to append for custom timeline"
+msgstr "Mukautettuun aikajanaan lisättävät metatiedot"
+
+#: src/Form/SettingsFieldset.php:157 src/Form/SettingsFieldset.php:180
+#: src/Form/TimelineExhibitFieldset.php:111
+#: src/Form/TimelineExhibitFieldset.php:133 src/Form/TimelineFieldset.php:140
+#: src/Form/TimelineFieldset.php:162
+msgid "Resource class label"
+msgstr "Aineistotyypin nimike"
+
+#: src/Form/SettingsFieldset.php:167 src/Form/SettingsFieldset.php:190
+#: src/Form/TimelineExhibitFieldset.php:121
+#: src/Form/TimelineExhibitFieldset.php:143 src/Form/TimelineFieldset.php:150
+#: src/Form/TimelineFieldset.php:172
+msgid "Select a metadata…"
+msgstr "Valitse metatieto…"
+
+#: src/Form/SettingsFieldset.php:175 src/Form/TimelineExhibitFieldset.php:128
+#: src/Form/TimelineFieldset.php:157
+msgid "Metadata to use as group"
+msgstr "Ryhmänä käytettävä metatieto"
+
+#: src/Form/SettingsFieldset.php:198 src/Form/TimelineFieldset.php:179
+msgid "Group: value annotation property"
+msgstr "Ryhmä: arvon merkkauksen ominaisuus"
+
+#: src/Form/SettingsFieldset.php:199 src/Form/TimelineFieldset.php:180
+msgid ""
+"If set, the group will be extracted from the value annotation of the group "
+"property above."
+msgstr ""
+"Jos asetettu, ryhmä poimitaan yllä olevan ryhmäominaisuuden arvon "
+"merkkauksesta."
+
+#: src/Form/SettingsFieldset.php:215 src/Form/TimelineExhibitFieldset.php:150
+#: src/Form/TimelineFieldset.php:195
+msgid "Default group"
+msgstr "Oletusryhmä"
+
+#: src/Form/SettingsFieldset.php:227 src/Form/TimelineFieldset.php:207
+msgid "Render year"
+msgstr "Vuoden esitys"
+
+#: src/Form/SettingsFieldset.php:228 src/Form/TimelineFieldset.php:208
+msgid ""
+"When a date is a single year, like \"1066\", the value should be interpreted "
+"to be displayed on the timeline."
+msgstr ""
+"Kun päivämäärä on pelkkä vuosi, kuten \"1066\", arvo on tulkittava, jotta se "
+"voidaan näyttää aikajanalla."
+
+#: src/Form/SettingsFieldset.php:230 src/Form/TimelineFieldset.php:210
+msgid "Pick first January"
+msgstr "Valitse 1. tammikuuta"
+
+#: src/Form/SettingsFieldset.php:231 src/Form/TimelineFieldset.php:211
+msgid "Pick first July"
+msgstr "Valitse 1. heinäkuuta"
+
+#: src/Form/SettingsFieldset.php:232 src/Form/TimelineFieldset.php:212
+msgid "Mark entire year"
+msgstr "Merkitse koko vuosi"
+
+#: src/Form/SettingsFieldset.php:233 src/Form/TimelineFieldset.php:213
+msgid "Skip the resource"
+msgstr "Ohita aineisto"
+
+#: src/Form/SettingsFieldset.php:245 src/Form/TimelineFieldset.php:224
+msgid "Center date"
+msgstr "Keskipäivämäärä"
+
+#: src/Form/SettingsFieldset.php:246 src/Form/TimelineFieldset.php:225
+msgid ""
+"Set the default center date for the timeline. The format should be \"YYYY-MM-"
+"DD\". An empty value means \"now\", \"0000-00-00\" the earliest date, and "
+"\"9999-99-99\" the latest date."
+msgstr ""
+"Määritä aikajanan oletusarvoinen keskipäivämäärä. Muodon on oltava \"YYYY-MM-"
+"DD\". Tyhjä arvo tarkoittaa \"nyt\", \"0000-00-00\" varhaisinta päivämäärää "
+"ja \"9999-99-99\" viimeisintä päivämäärää."
+
+#: src/Form/SettingsFieldset.php:260 src/Form/TimelineExhibitFieldset.php:176
+#: src/Form/TimelineFieldset.php:238
+msgid "Eras/Periods"
+msgstr "Aikakaudet/jaksot"
+
+#: src/Form/SettingsFieldset.php:261 src/Form/TimelineExhibitFieldset.php:177
+#: src/Form/TimelineFieldset.php:239
+msgid ""
+"Write one era by line like \"Summer 2024 = 2024-06-20/2024-09-21\". Year can "
+"be set alone. Require Knightlab."
+msgstr ""
+"Kirjoita yksi aikakausi riville, esim. \"Kesä 2024 = "
+"2024-06-20/2024-09-21\". Vuoden voi antaa yksinään. Vaatii Knightlabin."
+
+#: src/Form/SettingsFieldset.php:275 src/Form/TimelineExhibitFieldset.php:190
+#: src/Form/TimelineFieldset.php:252
+msgid "Markers for well-known or extra events"
+msgstr "Merkinnät tunnetuille tai lisätapahtumille"
+
+#: src/Form/SettingsFieldset.php:276 src/Form/TimelineExhibitFieldset.php:191
+#: src/Form/TimelineFieldset.php:253
+msgid ""
+"Write one markers by line like \"Night of the 4th August = 1789-08-04 = "
+"Abolition of feudalism in France\". Year can be set alone. Require Knightlab."
+msgstr ""
+"Kirjoita yksi merkintä riville, esim. \"Elokuun 4. päivän yö = 1789-08-04 = "
+"Feodalismin lakkauttaminen Ranskassa\". Vuoden voi antaa yksinään. Vaatii "
+"Knightlabin."
+
+#: src/Form/SettingsFieldset.php:295 src/Form/TimelineFieldset.php:271
+msgid "Thumbnail to use"
+msgstr "Käytettävä esikatselukuva"
+
+#: src/Form/SettingsFieldset.php:297 src/Form/TimelineFieldset.php:273
+msgid "Square"
+msgstr "Neliö"
+
+#: src/Form/SettingsFieldset.php:299 src/Form/TimelineFieldset.php:275
+msgid "Large"
+msgstr "Suuri"
+
+#: src/Form/SettingsFieldset.php:300 src/Form/TimelineFieldset.php:276
+msgid "Original (not recommended)"
+msgstr "Alkuperäinen (ei suositella)"
+
+#: src/Form/SettingsFieldset.php:313 src/Form/TimelineFieldset.php:288
+msgid "Use the specific thumbnail of the resource if any"
+msgstr "Käytä aineiston omaa esikatselukuvaa, jos sellainen on"
+
+#: src/Form/SettingsFieldset.php:325 src/Form/TimelineFieldset.php:299
+msgid "Timeline viewer params"
+msgstr "Aikajananäkymän parametrit"
+
+#: src/Form/SettingsFieldset.php:326 src/Form/TimelineExhibitFieldset.php:210
+#: src/Form/TimelineFieldset.php:300
+msgid ""
+"Set the default params of the viewer as json, or let empty for the included "
+"default."
+msgstr ""
+"Määritä näkymän oletusparametrit json-muodossa tai jätä tyhjäksi "
+"käyttääksesi sisäänrakennettuja oletuksia."
+
+#: src/Form/SettingsFieldset.php:339 src/Form/TimelineExhibitFieldset.php:223
+#: src/Form/TimelineFieldset.php:312
+msgid "Open links in current browse tab"
+msgstr "Avaa linkit nykyisessä selaimen välilehdessä"
+
+#: src/Form/TimelineExhibitFieldset.php:26
+msgid "Start date property"
+msgstr "Alkupäivämäärän ominaisuus"
+
+#: src/Form/TimelineExhibitFieldset.php:27
+msgid "Date to use from the attachement when no date is set."
+msgstr "Liitteestä käytettävä päivämäärä, kun päivämäärää ei ole asetettu."
+
+#: src/Form/TimelineExhibitFieldset.php:42
+msgid "Start date: value annotation property"
+msgstr "Alkupäivämäärä: arvon merkkauksen ominaisuus"
+
+#: src/Form/TimelineExhibitFieldset.php:43
+msgid ""
+"If set, the start date will be extracted from the value annotation of the "
+"start date property above."
+msgstr ""
+"Jos asetettu, alkupäivämäärä poimitaan yllä olevan "
+"alkupäivämääräominaisuuden arvon merkkauksesta."
+
+#: src/Form/TimelineExhibitFieldset.php:58
+msgid "End date property"
+msgstr "Loppupäivämäärän ominaisuus"
+
+#: src/Form/TimelineExhibitFieldset.php:59
+msgid "End date to use from the attachement when no end date is set."
+msgstr ""
+"Liitteestä käytettävä loppupäivämäärä, kun loppupäivämäärää ei ole asetettu."
+
+#: src/Form/TimelineExhibitFieldset.php:74
+msgid "End date: value annotation property"
+msgstr "Loppupäivämäärä: arvon merkkauksen ominaisuus"
+
+#: src/Form/TimelineExhibitFieldset.php:75
+msgid ""
+"If set, the end date will be extracted from the value annotation of the end "
+"date property above."
+msgstr ""
+"Jos asetettu, loppupäivämäärä poimitaan yllä olevan "
+"loppupäivämääräominaisuuden arvon merkkauksesta."
+
+#: src/Form/TimelineExhibitFieldset.php:90
+msgid "Credit property"
+msgstr "Tekijätietojen ominaisuus"
+
+#: src/Form/TimelineExhibitFieldset.php:91
+msgid ""
+"Credit to use from the attachement when no credit is set (generally creator "
+"or rights)."
+msgstr ""
+"Liitteestä käytettävät tekijätiedot, kun niitä ei ole asetettu (yleensä "
+"tekijä tai oikeudet)."
+
+#: src/Form/TimelineExhibitFieldset.php:161
+msgid "Scale"
+msgstr "Asteikko"
+
+#: src/Form/TimelineExhibitFieldset.php:163
+msgid "Human"
+msgstr "Inhimillinen"
+
+#: src/Form/TimelineExhibitFieldset.php:164
+msgid "Cosmological"
+msgstr "Kosmologinen"
+
+#: src/Form/TimelineExhibitFieldset.php:237
+msgid ""
+"Spreadsheet filename or url (csv or tsv) to fill following exhibit slides "
+"automatically"
+msgstr ""
+"Laskentataulukon tiedostonimi tai url (csv tai tsv) seuraavien "
+"näyttelydiojen automaattiseen täyttöön"
+
+#: src/Form/TimelineExhibitFieldset.php:238
+msgid ""
+"Spreadsheet filename or url (ods, csv or tsv) to fill following exhibit "
+"slides automatically"
+msgstr ""
+"Laskentataulukon tiedostonimi tai url (ods, csv tai tsv) seuraavien "
+"näyttelydiojen automaattiseen täyttöön"
+
+#: src/Form/TimelineExhibitFieldset.php:239
+msgid ""
+"The file may be uploaded via the module Easy Admin or an url.\n"
+"The column \"Media\" may be a numeric item or media id,  asset/xxx, any url "
+"to a media, or a item identifier (Dublin Core).\n"
+"When Media is a resource, other columns will be filled when empty (title, "
+"description, dates).\n"
+"Warning: when a valid file is uploaded, all existing slides will be "
+"replaced. The page should be saved to regenerate slides."
+msgstr ""
+"Tiedoston voi ladata Easy Admin -moduulin kautta tai url-osoitteena.\n"
+"Sarake \"Media\" voi olla aineiston tai tallenteen numeerinen id, asset/xxx, "
+"mikä tahansa tallenteen url tai aineiston tunniste (Dublin Core).\n"
+"Kun Media on aineisto, muut sarakkeet täytetään, jos ne ovat tyhjiä (nimeke, "
+"kuvaus, päivämäärät).\n"
+"Varoitus: kun kelvollinen tiedosto ladataan, kaikki nykyiset diat korvataan. "
+"Sivu on tallennettava diojen luomiseksi uudelleen."
+
+#: src/Form/TimelineExhibitFieldset.php:258
+msgid "Slides"
+msgstr "Diat"
+
+#: src/Form/TimelineExhibitFieldset.php:284
+msgid "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+msgstr "o:block[__blockIndex__][o:data][slides][__slideIndex__]"
+
+#: src/Form/TimelineExhibitFieldset.php:315
+msgid "Main content: Resource"
+msgstr "Pääsisältö: Aineisto"
+
+#: src/Form/TimelineExhibitFieldset.php:328
+msgid "Main content: Or asset"
+msgstr "Pääsisältö: Tai tiedosto"
+
+#: src/Form/TimelineExhibitFieldset.php:338
+msgid "Main content: Or external media"
+msgstr "Pääsisältö: Tai ulkoinen tallenne"
+
+#: src/Form/TimelineExhibitFieldset.php:353
+msgid "Era"
+msgstr "Aikakausi"
+
+#: src/Form/TimelineExhibitFieldset.php:366
+msgid "Start date"
+msgstr "Alkupäivämäärä"
+
+#: src/Form/TimelineExhibitFieldset.php:379
+msgid "Display date for start"
+msgstr "Näytettävä alkupäivämäärä"
+
+#: src/Form/TimelineExhibitFieldset.php:389
+msgid "End date"
+msgstr "Loppupäivämäärä"
+
+#: src/Form/TimelineExhibitFieldset.php:402
+msgid "Display date for end"
+msgstr "Näytettävä loppupäivämäärä"
+
+#: src/Form/TimelineExhibitFieldset.php:412
+msgid "Display main date"
+msgstr "Näytettävä pääpäivämäärä"
+
+#: src/Form/TimelineExhibitFieldset.php:422
+msgid "Headline"
+msgstr "Otsikko"
+
+#: src/Form/TimelineExhibitFieldset.php:454
+msgid "Credit"
+msgstr "Tekijätiedot"
+
+#: src/Form/TimelineExhibitFieldset.php:466
+msgid "Background: Resource"
+msgstr "Tausta: Aineisto"
+
+#: src/Form/TimelineExhibitFieldset.php:479
+msgid "Background: Or asset"
+msgstr "Tausta: Tai tiedosto"
+
+#: src/Form/TimelineExhibitFieldset.php:489
+msgid "Background: Or external file"
+msgstr "Tausta: Tai ulkoinen tiedosto"
+
+#: src/Form/TimelineExhibitFieldset.php:501
+msgid "Background: Or color"
+msgstr "Tausta: Tai väri"
+
+#: src/Form/TimelineExhibitFieldset.php:502
+msgid "A css color as hexadecimal or keyword."
+msgstr "Css-väri heksadesimaalina tai avainsanana."
+
+#: src/Form/TimelineExhibitFieldset.php:524
+msgid "Add another slide"
+msgstr "Lisää uusi dia"
+
+#: src/Form/TimelineExhibitFieldset.php:535
+msgid "Remove this slide"
+msgstr "Poista tämä dia"
+
+#: src/Form/TimelineFieldset.php:22
+msgid "Search pool query"
+msgstr "Aineistojoukon hakulause"
+
+#: src/Form/TimelineFieldset.php:23
+msgid ""
+"Restrict timeline to a particular subset of resources, for example a site."
+msgstr ""
+"Rajaa aikajana tiettyyn aineistojen osajoukkoon, esimerkiksi sivustoon."
+
+#: src/Controller/ApiController.php:91
+msgid "A well-formed url or a query is needed to get a timeline."
+msgstr "Aikajanan hakemiseen tarvitaan kelvollinen url tai hakulause."
+
+#: src/Controller/ApiController.php:101
+msgid "Block or resource not found"
+msgstr "Lohkoa tai aineistoa ei löytynyt"
+
+#: src/Controller/ApiController.php:125
+#, php-format
+msgid "Id %d is not a timeline."
+msgstr "Id %d ei ole aikajana."
+
+#: src/Site/ResourcePageBlockLayout/Timeline.php:16
+#: src/Site/BlockLayout/Timeline.php:41
+msgid "Timeline"
+msgstr "Aikajana"
+
+#: src/Site/ResourcePageBlockLayout/TimelineKnightlab.php:16
+msgid "Timeline (Knightlab)"
+msgstr "Aikajana (Knightlab)"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:93
+msgid "Timeline Exhibit"
+msgstr "Aikajananäyttely"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:522
+msgid "A spreadsheet file path was set, but the Easy Admin is not enabled."
+msgstr ""
+"Laskentataulukon tiedostopolku on asetettu, mutta Easy Admin -moduuli ei ole "
+"käytössä."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:524
+msgid ""
+"The spreadsheet file path cannot contains a double \".\" in its path for "
+"security."
+msgstr ""
+"Laskentataulukon tiedostopolku ei turvallisuussyistä saa sisältää "
+"kaksinkertaista \".\"-merkkiä."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:526
+msgid "The spreadsheet file path contains forbidden characters."
+msgstr "Laskentataulukon tiedostopolku sisältää kiellettyjä merkkejä."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:530
+msgid "The spreadsheet file is not readable."
+msgstr "Laskentataulukkotiedostoa ei voi lukea."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:532
+msgid "The spreadsheet file is empty."
+msgstr "Laskentataulukkotiedosto on tyhjä."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:587
+msgid ""
+"The exact list of 19 headers of a Knightlab spreadsheet should be used: "
+"check {list}."
+msgstr ""
+"Knightlab-laskentataulukon 19 otsikon tarkkaa luetteloa on käytettävä: katso "
+"{list}."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:603
+msgid "Spreadsheet row #{index}: The cell content is invalid: {content}"
+msgstr ""
+"Laskentataulukon rivi #{index}: Solun sisältö on virheellinen: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:616
+msgid "Spreadsheet row #{index}: The Media \"{media}\" is an unknown resource."
+msgstr ""
+"Laskentataulukon rivi #{index}: Media \"{media}\" on tuntematon aineisto."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:627
+msgid "Spreadsheet row #{index}: The asset \"{asset}\" is unknown."
+msgstr "Laskentataulukon rivi #{index}: Tiedosto \"{asset}\" on tuntematon."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:668
+msgid "Spreadsheet row #{index}: column Media is invalid: {content}"
+msgstr ""
+"Laskentataulukon rivi #{index}: sarake Media on virheellinen: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:685
+msgid "Spreadsheet row #{index}: The Type \"{type}\" is unmanaged."
+msgstr "Laskentataulukon rivi #{index}: Tyyppiä \"{type}\" ei tueta."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:698
+msgid ""
+"Spreadsheet row #{index}: The start month \"{month}\" is set, but the year "
+"is empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Alkukuukausi \"{month}\" on asetettu, mutta "
+"vuosi puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:704
+msgid ""
+"Spreadsheet row #{index}: The start day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Alkupäivä \"{day}\" on asetettu, mutta "
+"kuukausi puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:710
+msgid ""
+"Spreadsheet row #{index}: The start time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Alkukellonaika \"{time}\" on asetettu, mutta "
+"päivä puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:729
+msgid ""
+"Spreadsheet row #{index}: The end month \"{month}\" is set, but the year is "
+"empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Loppukuukausi \"{month}\" on asetettu, mutta "
+"vuosi puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:735
+msgid ""
+"Spreadsheet row #{index}: The end day \"{day}\" is set, but the month is "
+"empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Loppupäivä \"{day}\" on asetettu, mutta "
+"kuukausi puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:741
+msgid ""
+"Spreadsheet row #{index}: The end time \"{time}\" is set, but the day is "
+"empty."
+msgstr ""
+"Laskentataulukon rivi #{index}: Loppukellonaika \"{time}\" on asetettu, "
+"mutta päivä puuttuu."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:761
+msgid "Spreadsheet row #{index}: A start year is required, except for title."
+msgstr ""
+"Laskentataulukon rivi #{index}: Alkuvuosi on pakollinen, paitsi otsikolle."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:770
+msgid ""
+"Spreadsheet row #{index}: A slide with type \"Era\" should have a start and "
+"an end date."
+msgstr ""
+"Laskentataulukon rivi #{index}: Tyypin \"Aikakausi\" dialla on oltava alku- "
+"ja loppupäivämäärä."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:808
+msgid "Spreadsheet row #{index}: column Background is invalid: {content}"
+msgstr ""
+"Laskentataulukon rivi #{index}: sarake Background on virheellinen: {content}"
+
+#: src/Site/BlockLayout/TimelineExhibit.php:834
+msgid ""
+"The support of OpenDocument Spreadsheet requires php version 8.1 or greater."
+msgstr "OpenDocument Spreadsheet -tuki vaatii php-version 8.1 tai uudemman."
+
+#: src/Site/BlockLayout/TimelineExhibit.php:940
+msgid "Some headers are duplicated."
+msgstr "Osa otsikoista on kaksoiskappaleita."
+
+#: src/Site/BlockLayout/Timeline.php:89
+msgid ""
+"The config of the Timeline viewer is not a valid json object. Nevertheless, "
+"the data are saved and it will be passed as it."
+msgstr ""
+"Aikajananäkymän asetukset eivät ole kelvollinen json-objekti. Tiedot "
+"kuitenkin tallennetaan ja välitetään sellaisenaan."
+
+#: config/module.config.php:30
+msgid "Simile (use internal assets)"
+msgstr "Simile (käyttää paikallisia tiedostoja)"
+
+#: config/module.config.php:31
+msgid "Simile online (use online js/css)"
+msgstr "Simile verkossa (käyttää verkon js/css-tiedostoja)"
+
+#: config/module.config.php:32
+msgid "Knightlab"
+msgstr "Knightlab"

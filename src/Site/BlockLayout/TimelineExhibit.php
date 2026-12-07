@@ -767,7 +767,7 @@ class TimelineExhibit extends AbstractBlockLayout implements TemplateableBlockLa
             if ($isSlideEra && (empty($slide['start_date']) || empty($slide['end_date']))) {
                 $slideHasError = true;
                 $errorStore->addError('spreadsheet', new PsrMessage(
-                    'Spreadsheet row #{index}: A slide with type "Era" should have a stard and a end end date.', // @translate
+                    'Spreadsheet row #{index}: A slide with type "Era" should have a start and an end date.', // @translate
                     ['index' => $index, 'time' => $row['End Time']]
                 ));
             }
@@ -838,11 +838,11 @@ class TimelineExhibit extends AbstractBlockLayout implements TemplateableBlockLa
         if (mb_strpos($spreadsheet, "\t") !== false) {
             $separator = "\t";
             $enclosure = "\0";
-            $escape = "\0";
+            $escape = '';
         } else {
             $separator = ',';
             $enclosure = '"';
-            $escape = '\\';
+            $escape = '';
         }
 
         $rows = array_map(fn ($v) => array_map('trim', array_map('strval', str_getcsv($v, $separator, $enclosure, $escape))), explode("\n", $spreadsheet));

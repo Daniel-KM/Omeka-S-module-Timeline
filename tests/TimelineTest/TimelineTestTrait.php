@@ -92,7 +92,7 @@ trait TimelineTestTrait
         $easyMeta = $this->getServiceLocator()->get('Common\EasyMeta');
 
         foreach ($data as $term => $values) {
-            if (strpos($term, ':') === false) {
+            if (strpos($term, ':') === false || strpos($term, 'o:') === 0) {
                 $itemData[$term] = $values;
                 continue;
             }
@@ -129,6 +129,9 @@ trait TimelineTestTrait
             }
             if (isset($value['@id'])) {
                 $valueData['@id'] = $value['@id'];
+            }
+            if (isset($value['@language'])) {
+                $valueData['@language'] = $value['@language'];
             }
             foreach ($value['@annotation'] ?? [] as $term => $annotationValues) {
                 $annotationPropertyId = $easyMeta->propertyId($term);

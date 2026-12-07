@@ -32,8 +32,10 @@ timelines['$timelineId'] = {
 };
 JS;
 
-$this->headLink()
-    ->appendStylesheet($assetUrl('css/timeline.css', 'Timeline'));
+if (!$this->setting('timeline_skip_default_css')) {
+    $this->headLink()
+        ->appendStylesheet($assetUrl('css/timeline.css', 'Timeline'));
+}
 $this->headScript()
     ->appendFile($assetUrl('js/timeline-simile.js', 'Timeline'))
     ->appendFile('https://simile-widgets.org/timeline/api/timeline-api.js?bundle=true')

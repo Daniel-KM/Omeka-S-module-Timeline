@@ -342,6 +342,17 @@ class SettingsFieldset extends Fieldset
                     'id' => 'timeline-link-to-self',
                 ],
             ])
+            ->add([
+                'name' => 'timeline_skip_default_css',
+                'type' => Element\Checkbox::class,
+                'options' => [
+                    'element_group' => 'timeline',
+                    'label' => 'Timeline: Skip default css', // @translate
+                ],
+                'attributes' => [
+                    'id' => 'timeline-skip-default-css',
+                ],
+            ])
         ;
     }
 }

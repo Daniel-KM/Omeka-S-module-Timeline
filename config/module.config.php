@@ -119,6 +119,7 @@ return [
             'timeline_thumbnail_resource' => true,
             'timeline_viewer' => '{}',
             'timeline_link_to_self' => false,
+            'timeline_skip_default_css' => false,
         ],
         'block_settings' => [
             'timeline' => [

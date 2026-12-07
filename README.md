@@ -41,11 +41,6 @@ of the module, because it is a slightly fixed version of the original one.
 
 Then install it like any other Omeka module and follow the config instructions.
 
-**WARNING**: If Omeka is https, if external assets are used, and if the Simile
-library is used, the library will not load on recent browsers, because the
-online library contains an url with unsecure http. In that case, you need to set
-the option "Use Internal library for Simile", that is the default anyway.
-
 * For test
 
 The module includes a comprehensive test suite with unit and functional tests.
@@ -102,12 +97,23 @@ Choose which fields you want the module to use on the timeline by default.
 
 All these parameters can be customized for each timeline.
 
+### Multilingual values
+
+When the site setting "Filter values based on site locale" is checked, the
+titles, descriptions and metadata of the timelines are selected according to
+the language of the site, like on the item pages. The language of the values
+must match the locale of the site: a value tagged `fr` or `fr-FR` is used for a
+site in French, but not a value tagged `fra`. The values without language are
+kept, and the first value is used when no value matches. The dates are not
+filtered.
+
 ### Url for the dynamic json
 
-The json is available at "/api/timeline?block-id=xxx". This url supports any
-dynamic standard item query too if you want to get the json without a block.
-The old route "timeline-block" (for url "/timeline/:block-id/events.json") was
-deprecated and removed in a version 3.4.22.
+The json is available at "/api/timeline/xxx", where xxx is the id of the block
+(or at "/api/timeline?block_id=xxx"). This url supports any dynamic standard
+item query too if you want to get the json without a block. The old route
+"timeline-block" (for url "/timeline/:block-id/events.json") was deprecated and
+removed in version 3.4.22.
 
 By default, the timeline is formatted for Simile. To get the Knightlab format,
 append `?output=knightlab` to the query.
@@ -432,8 +438,6 @@ and the [Curiothèque] of the [Institut Curie].
 [GNU/GPL]: https://www.gnu.org/licenses/gpl-3.0.html
 [FSF]: https://www.fsf.org
 [OSI]: http://opensource.org
-[themeing-plugin-pages]: http://omeka.org/codex/Theming_Plugin_Pages "Theming Plugin Pages"
-[Scholars’ Lab]: https://github.com/scholarslab
 [Saint-Quentin Art & Histoire]: http://saintquentinartethistoire.fr
 [Curiothèque]: https://curiotheque.musee.curie.fr/
 [Institut Curie]: https://curie.fr/

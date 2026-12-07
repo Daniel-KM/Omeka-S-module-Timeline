@@ -1,6 +1,6 @@
 'use strict';
 
-jQuery(document).ready(function($) {
+jQuery(function($) {
 
     if (typeof TL === 'undefined') {
         console.log('The timeline library should be loaded first.');

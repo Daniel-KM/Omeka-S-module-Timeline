@@ -1,7 +1,7 @@
 'use strict';
 
 (function ($) {
-    $(document).ready(function () {
+    $(function () {
 
         // TODO Make multiple assets form sortable.
         // TODO Use the removed base fieldset as a hidden base.

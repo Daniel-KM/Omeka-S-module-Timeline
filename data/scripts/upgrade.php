@@ -439,3 +439,10 @@ if (version_compare($oldVersion, '3.4.30', '<')) {
     $message->setEscapeHtml(false);
     $messenger->addSuccess($message);
 }
+
+if (version_compare($oldVersion, '3.4.32', '<')) {
+    $message = new PsrMessage(
+        'The values of the timelines are now displayed in the language of the site when the site setting "Filter values based on site locale" is set.' // @translate
+    );
+    $messenger->addSuccess($message);
+}
